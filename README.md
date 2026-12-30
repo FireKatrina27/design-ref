@@ -9,11 +9,12 @@
 - [页眉页脚](页眉页脚/) · 16 张，阿冲设计便签（含 2 张宣传页）
 - [法式复古排版](法式复古排版/) · 5 张，头上有犄角哦
 - [半透明叠纸版式](半透明叠纸版式/) · 8 张，寂见视觉设计
-- [品牌视觉](品牌视觉/) · 8 张，Blue Labo
+- [品牌视觉](品牌视觉/) · 14 张，Blue Labo 8 张、STAR CHU 品牌手册 6 张
 - [照片转插画](照片转插画/) · 6 张，瞌睡莲
 - [旅行手帐贴纸](旅行手帐贴纸/) · 5 张，carolinaaafy
 - [极简图形提炼](极简图形提炼/) · 13 张，HIKARIHO
-- [PPT版式](PPT版式/) · 11 张，现代家居 6 张、GUCCI 品牌调研 5 张
+- [PPT版式](PPT版式/) · 16 张，现代家居 6 张、GUCCI 品牌调研 5 张、夹纸式画册 5 张
+- [时尚专题排版](时尚专题排版/) · 6 张，Rick Owens 暗黑先锋三十年
 
 ## 图片索引
 
@@ -115,6 +116,23 @@
 | [<img src="PPT版式/0009-GUCCI设计概念.jpg" width="140" alt="GUCCI设计概念">](PPT版式/0009-GUCCI设计概念.jpg) | PPT版式 · 09 GUCCI设计概念 | GUCCI、品牌调研、双图对照、红绿条纹、字母蒙版 | 用竖向织带分隔黑白和彩色人像，把章节名称放在织带中央。 | [PPT摸鱼攻略社 · 小红书](https://www.xiaohongshu.com/discovery/item/693a084d0000000019024619) |
 | [<img src="PPT版式/0010-GUCCI市场分析.jpg" width="140" alt="GUCCI市场分析">](PPT版式/0010-GUCCI市场分析.jpg) | PPT版式 · 10 GUCCI市场分析 | GUCCI、品牌调研、市场分析、红绿配色、产品陈列 | 将人物照片和红色说明栏并排，下方系列展示用三幅等宽竖图。 | [PPT摸鱼攻略社 · 小红书](https://www.xiaohongshu.com/discovery/item/693a084d0000000019024619) |
 | [<img src="PPT版式/0011-GUCCI设计阐释.jpg" width="140" alt="GUCCI设计阐释">](PPT版式/0011-GUCCI设计阐释.jpg) | PPT版式 · 11 GUCCI设计阐释 | GUCCI、品牌调研、章节编号、大留白、对比卡片 | 将编号放入左侧窄栏，右侧草地照片的暗部用来排白色标题。 | [PPT摸鱼攻略社 · 小红书](https://www.xiaohongshu.com/discovery/item/693a084d0000000019024619) |
+| [<img src="品牌视觉/0009-品牌手册总览.jpg" width="140" alt="品牌手册总览">](品牌视觉/0009-品牌手册总览.jpg) | 品牌视觉 · 09 品牌手册总览 | 品牌手册、系列总览、大留白 | 用大幅宣言页领起四张缩略图，先展示语气再展示细节。 | [STAR CHU · 小红书](https://www.xiaohongshu.com/discovery/item/68cd53a9000000001203355f) |
+| [<img src="品牌视觉/0010-飞鸟与宣言.jpg" width="140" alt="飞鸟与宣言">](品牌视觉/0010-飞鸟与宣言.jpg) | 品牌视觉 · 10 飞鸟与宣言 | 品牌手册、剪影、中轴排版 | 封面用白色飞鸟切开灰色风景，内页将同一剪影淡化为标题底纹。 | [STAR CHU · 小红书](https://www.xiaohongshu.com/discovery/item/68cd53a9000000001203355f) |
+| [<img src="品牌视觉/0011-服装风格解析.jpg" width="140" alt="服装风格解析">](品牌视觉/0011-服装风格解析.jpg) | 品牌视觉 · 11 服装风格解析 | 品牌手册、图文混排、拼贴 | 以白衬衫照片为中心，两侧分别放人物比例和材质说明。 | [STAR CHU · 小红书](https://www.xiaohongshu.com/discovery/item/68cd53a9000000001203355f) |
+| [<img src="品牌视觉/0012-造型陈列.jpg" width="140" alt="造型陈列">](品牌视觉/0012-造型陈列.jpg) | 品牌视觉 · 12 造型陈列 | 品牌手册、人物抠图、网格排版 | 把成排全身像与放大局部并置，下页用两行造型图对照款式。 | [STAR CHU · 小红书](https://www.xiaohongshu.com/discovery/item/68cd53a9000000001203355f) |
+| [<img src="品牌视觉/0013-服饰与色谱.jpg" width="140" alt="服饰与色谱">](品牌视觉/0013-服饰与色谱.jpg) | 品牌视觉 · 13 服饰与色谱 | 品牌手册、色卡、纵向分栏 | 从服饰中提取黑白灰和暗红，做成等高竖条与右侧人物呼应。 | [STAR CHU · 小红书](https://www.xiaohongshu.com/discovery/item/68cd53a9000000001203355f) |
+| [<img src="品牌视觉/0014-门店与尾页.jpg" width="140" alt="门店与尾页">](品牌视觉/0014-门店与尾页.jpg) | 品牌视觉 · 14 门店与尾页 | 品牌手册、空间摄影、风景留白 | 门店照片沿双栏对齐，尾页在孤树右侧的雾景中排字。 | [STAR CHU · 小红书](https://www.xiaohongshu.com/discovery/item/68cd53a9000000001203355f) |
+| [<img src="时尚专题排版/0001-专题总览.jpg" width="140" alt="专题总览">](时尚专题排版/0001-专题总览.jpg) | 时尚专题排版 · 01 专题总览 | Rick Owens、暗黑先锋、系列总览、双栏 | 用两列等宽页面展示黑白底色交替的节奏。 | [是个凶手 · 小红书](https://www.xiaohongshu.com/discovery/item/6af177a60000000036010340) |
+| [<img src="时尚专题排版/0002-人物封面与目录.jpg" width="140" alt="人物封面与目录">](时尚专题排版/0002-人物封面与目录.jpg) | 时尚专题排版 · 02 人物封面与目录 | Rick Owens、暗黑先锋、黑白人像、章节编号 | 将肖像放在白底右下角，下接黑底双栏编号目录。 | [是个凶手 · 小红书](https://www.xiaohongshu.com/discovery/item/6af177a60000000036010340) |
+| [<img src="时尚专题排版/0003-秀场与支线.jpg" width="140" alt="秀场与支线">](时尚专题排版/0003-秀场与支线.jpg) | 时尚专题排版 · 03 秀场与支线 | Rick Owens、暗黑先锋、黑白对比、人物抠图 | 上半页用深底拼接秀场照片，下半页换白底突出服装轮廓。 | [是个凶手 · 小红书](https://www.xiaohongshu.com/discovery/item/6af177a60000000036010340) |
+| [<img src="时尚专题排版/0004-展览与家具.jpg" width="140" alt="展览与家具">](时尚专题排版/0004-展览与家具.jpg) | 时尚专题排版 · 04 展览与家具 | Rick Owens、暗黑先锋、棋盘网格、产品摄影 | 用黑白格分开展品，家具部分改用横向大图表现尺度。 | [是个凶手 · 小红书](https://www.xiaohongshu.com/discovery/item/6af177a60000000036010340) |
+| [<img src="时尚专题排版/0005-配饰与鞋履.jpg" width="140" alt="配饰与鞋履">](时尚专题排版/0005-配饰与鞋履.jpg) | 时尚专题排版 · 05 配饰与鞋履 | Rick Owens、暗黑先锋、局部特写、斜向排版 | 用横贯画面的手臂展示首饰，再让斜排文字顺着鞋履阵列延伸。 | [是个凶手 · 小红书](https://www.xiaohongshu.com/discovery/item/6af177a60000000036010340) |
+| [<img src="时尚专题排版/0006-秀场回顾.jpg" width="140" alt="秀场回顾">](时尚专题排版/0006-秀场回顾.jpg) | 时尚专题排版 · 06 秀场回顾 | Rick Owens、暗黑先锋、群像摄影、窄栏正文 | 将单人造型和整组谢幕照上下对照，右侧保留窄栏说明。 | [是个凶手 · 小红书](https://www.xiaohongshu.com/discovery/item/6af177a60000000036010340) |
+| [<img src="PPT版式/0012-创意机构画册总览.jpg" width="140" alt="创意机构画册总览">](PPT版式/0012-创意机构画册总览.jpg) | PPT版式 · 12 创意机构画册总览 | A342、夹纸式排版、系列总览、红白配色 | 两列缩略图交替安排红底和白底，方便比较章节层级。 | [番茄 PPT · 小红书](https://www.xiaohongshu.com/discovery/item/6ad1ebe5000000000b007ab6) |
+| [<img src="PPT版式/0013-作品集封面.jpg" width="140" alt="作品集封面">](PPT版式/0013-作品集封面.jpg) | PPT版式 · 13 作品集封面 | A342、夹纸式排版、超大标题、时间轴 | 用两行紧排红字占据左上角，方法页以细线和节点串联三栏。 | [番茄 PPT · 小红书](https://www.xiaohongshu.com/discovery/item/6ad1ebe5000000000b007ab6) |
+| [<img src="PPT版式/0014-创意原则与专长.jpg" width="140" alt="创意原则与专长">](PPT版式/0014-创意原则与专长.jpg) | PPT版式 · 14 创意原则与专长 | A342、夹纸式排版、三联画、拍立得 | 将人像分成三幅编号竖图，专长页改用五张等高相卡。 | [番茄 PPT · 小红书](https://www.xiaohongshu.com/discovery/item/6ad1ebe5000000000b007ab6) |
+| [<img src="PPT版式/0015-精选项目与流程.jpg" width="140" alt="精选项目与流程">](PPT版式/0015-精选项目与流程.jpg) | PPT版式 · 15 精选项目与流程 | A342、夹纸式排版、金属夹、编号列表 | 让夹住的照片叠在项目横线上，右侧编号保持清晰。 | [番茄 PPT · 小红书](https://www.xiaohongshu.com/discovery/item/6ad1ebe5000000000b007ab6) |
+| [<img src="PPT版式/0016-服务与成果.jpg" width="140" alt="服务与成果">](PPT版式/0016-服务与成果.jpg) | PPT版式 · 16 服务与成果 | A342、夹纸式排版、文件夹标签、红白配色 | 用六张并排的标签卡展示服务，成果页把条目集中在右下角。 | [番茄 PPT · 小红书](https://www.xiaohongshu.com/discovery/item/6ad1ebe5000000000b007ab6) |
 
 ## 怎么找参考
 
