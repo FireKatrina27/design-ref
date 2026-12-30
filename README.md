@@ -9,13 +9,17 @@
 - [页眉页脚](页眉页脚/) · 16 张，阿冲设计便签（含 2 张宣传页）
 - [法式复古排版](法式复古排版/) · 5 张，头上有犄角哦
 - [半透明叠纸版式](半透明叠纸版式/) · 8 张，寂见视觉设计
-- [品牌视觉](品牌视觉/) · 32 张，Blue Labo 8 张、STAR CHU 品牌手册 6 张、四时之序 6 张、Burberry 12 张（含 1 张会员宣传页）
+- [品牌视觉](品牌视觉/) · 39 张，Blue Labo 8 张、STAR CHU 品牌手册 6 张、四时之序 6 张、Burberry 12 张（含 1 张会员宣传页）、甜点教学 7 张
 - [包装设计](包装设计/) · 13 张，Mu Form 香薰
 - [照片转插画](照片转插画/) · 6 张，瞌睡莲
 - [旅行手帐贴纸](旅行手帐贴纸/) · 5 张，carolinaaafy
 - [极简图形提炼](极简图形提炼/) · 13 张，HIKARIHO
-- [PPT版式](PPT版式/) · 16 张，现代家居 6 张、GUCCI 品牌调研 5 张、夹纸式画册 5 张
+- [PPT版式](PPT版式/) · 23 张，现代家居 6 张、GUCCI 品牌调研 5 张、夹纸式画册 5 张、B229作品集 7 张
 - [时尚专题排版](时尚专题排版/) · 6 张，Rick Owens 暗黑先锋三十年
+- [信笺与邀请函](信笺与邀请函/) · 4 张，ladyb.creative 4 张
+- [平面海报](平面海报/) · 27 张，拼贴排版 14 张、开心果甜品 9 张、瑞士风 4 张
+- [设计风格参考](设计风格参考/) · 4 张，风格对照 4 张
+- [作品集排版](作品集排版/) · 20 张，黑胶唱片 20 张
 
 ## 图片索引
 
@@ -165,6 +169,75 @@
 | [<img src="品牌视觉/0030-Burberry-蓝色秀场.jpg" width="140" alt="Burberry 蓝色秀场">](品牌视觉/0030-Burberry-蓝色秀场.jpg) | 品牌视觉 · 30 Burberry 蓝色秀场 | 品牌手册、秀场摄影、城市线描 | 让蓝色跑道过渡到深蓝底图，用白线勾勒城市天际线。 | [SOOdesign · 小红书](https://www.xiaohongshu.com/discovery/item/68b172a0000000001d00fd97) |
 | [<img src="品牌视觉/0031-Burberry-品牌空间.jpg" width="140" alt="Burberry 品牌空间">](品牌视觉/0031-Burberry-品牌空间.jpg) | 品牌视觉 · 31 Burberry 品牌空间 | 品牌手册、建筑摄影、远近对照 | 先用小幅航拍交代全貌，再用通栏照片展示阶梯结构。 | [SOOdesign · 小红书](https://www.xiaohongshu.com/discovery/item/68b172a0000000001d00fd97) |
 | [<img src="品牌视觉/0032-Burberry-会员宣传页.jpg" width="140" alt="Burberry 会员宣传页">](品牌视觉/0032-Burberry-会员宣传页.jpg) | 品牌视觉 · 32 Burberry 会员宣传页 | 品牌手册、宣传页、荧光黄 | 用亮黄色标题和小图标分隔黑底上的六项权益。 | [SOOdesign · 小红书](https://www.xiaohongshu.com/discovery/item/68b172a0000000001d00fd97) |
+| [<img src="信笺与邀请函/0001-婚礼信封.jpg" width="140" alt="婚礼信封">](信笺与邀请函/0001-婚礼信封.jpg) | 信笺与邀请函 · 01 婚礼信封 | ladyb.creative、半透明叠层、酒红色 | 让波浪边请柬露出信封，花体字横跨封面。 | [山葵栗 · 小红书](https://www.xiaohongshu.com/discovery/item/68db92b10000000003036966) |
+| [<img src="信笺与邀请函/0002-丝带请柬.jpg" width="140" alt="丝带请柬">](信笺与邀请函/0002-丝带请柬.jpg) | 信笺与邀请函 · 02 丝带请柬 | ladyb.creative、异形裁切、蝴蝶结 | 把小照片嵌在中央，丝带沿右上角斜落。 | [山葵栗 · 小红书](https://www.xiaohongshu.com/discovery/item/68db92b10000000003036966) |
+| [<img src="信笺与邀请函/0003-庄园相卡.jpg" width="140" alt="庄园相卡">](信笺与邀请函/0003-庄园相卡.jpg) | 信笺与邀请函 · 03 庄园相卡 | ladyb.creative、皮革压印、照片拼贴 | 用斜放的姓名卡衔接压印皮面与庄园照片。 | [山葵栗 · 小红书](https://www.xiaohongshu.com/discovery/item/68db92b10000000003036966) |
+| [<img src="信笺与邀请函/0004-花影徽章.jpg" width="140" alt="花影徽章">](信笺与邀请函/0004-花影徽章.jpg) | 信笺与邀请函 · 04 花影徽章 | ladyb.creative、单色线描、复古纹样 | 在暗花背景上用浅色细线描出对称徽章。 | [山葵栗 · 小红书](https://www.xiaohongshu.com/discovery/item/68db92b10000000003036966) |
+| [<img src="平面海报/0001-面包吊牌.jpg" width="140" alt="面包吊牌">](平面海报/0001-面包吊牌.jpg) | 平面海报 · 01 面包吊牌 | 拼贴排版、牛皮纸、异形标签 | 用细绳把面包形标签串成阅读路径。 | [Joy DESIGN · 小红书](https://www.xiaohongshu.com/discovery/item/68ca22e8000000001201f6b4) |
+| [<img src="平面海报/0002-春季口袋.jpg" width="140" alt="春季口袋">](平面海报/0002-春季口袋.jpg) | 平面海报 · 02 春季口袋 | 拼贴排版、纸张叠放、粉蓝配色 | 用不同高度的口袋露出照片和卡片标题。 | [Joy DESIGN · 小红书](https://www.xiaohongshu.com/discovery/item/68ca22e8000000001201f6b4) |
+| [<img src="平面海报/0003-促销表单.jpg" width="140" alt="促销表单">](平面海报/0003-促销表单.jpg) | 平面海报 · 03 促销表单 | 拼贴排版、表格、回形针 | 把日期地点分行填写，右边叠放照片。 | [Joy DESIGN · 小红书](https://www.xiaohongshu.com/discovery/item/68ca22e8000000001201f6b4) |
+| [<img src="平面海报/0004-紫色街拍.jpg" width="140" alt="紫色街拍">](平面海报/0004-紫色街拍.jpg) | 平面海报 · 04 紫色街拍 | 拼贴排版、动感模糊、斜排文字 | 让文字行顺着街景的倾斜方向排列。 | [Joy DESIGN · 小红书](https://www.xiaohongshu.com/discovery/item/68ca22e8000000001201f6b4) |
+| [<img src="平面海报/0005-街头粉笔.jpg" width="140" alt="街头粉笔">](平面海报/0005-街头粉笔.jpg) | 平面海报 · 05 街头粉笔 | 拼贴排版、实景字体、粉色点缀 | 将粉色标题放在路面中央，用鞋尖围住下缘。 | [Joy DESIGN · 小红书](https://www.xiaohongshu.com/discovery/item/68ca22e8000000001201f6b4) |
+| [<img src="平面海报/0006-穿搭清单.jpg" width="140" alt="穿搭清单">](平面海报/0006-穿搭清单.jpg) | 平面海报 · 06 穿搭清单 | 拼贴排版、人物抠图、价格标签 | 全身照居中，配件与价格分列两侧。 | [Joy DESIGN · 小红书](https://www.xiaohongshu.com/discovery/item/68ca22e8000000001201f6b4) |
+| [<img src="平面海报/0007-粉色便签.jpg" width="140" alt="粉色便签">](平面海报/0007-粉色便签.jpg) | 平面海报 · 07 粉色便签 | 拼贴排版、长尾夹、手写体 | 用夹子固定倾斜便签，右侧留给整齐正文。 | [Joy DESIGN · 小红书](https://www.xiaohongshu.com/discovery/item/68ca22e8000000001201f6b4) |
+| [<img src="平面海报/0008-户外涂鸦.jpg" width="140" alt="户外涂鸦">](平面海报/0008-户外涂鸦.jpg) | 平面海报 · 08 户外涂鸦 | 拼贴排版、手绘字、彩色线条 | 让彩线穿过栏杆，手绘标题放在天空处。 | [Joy DESIGN · 小红书](https://www.xiaohongshu.com/discovery/item/68ca22e8000000001201f6b4) |
+| [<img src="平面海报/0009-镜框人像.jpg" width="140" alt="镜框人像">](平面海报/0009-镜框人像.jpg) | 平面海报 · 09 镜框人像 | 拼贴排版、装饰边框、蝴蝶结 | 金色镜框圈住人像，日期沿下边缘横排。 | [Joy DESIGN · 小红书](https://www.xiaohongshu.com/discovery/item/68ca22e8000000001201f6b4) |
+| [<img src="平面海报/0010-薄荷票据.jpg" width="140" alt="薄荷票据">](平面海报/0010-薄荷票据.jpg) | 平面海报 · 10 薄荷票据 | 拼贴排版、贴纸、蓝绿配色 | 用细框包住散落的贴纸，下方独立排信息栏。 | [Joy DESIGN · 小红书](https://www.xiaohongshu.com/discovery/item/68ca22e8000000001201f6b4) |
+| [<img src="平面海报/0011-店铺速写.jpg" width="140" alt="店铺速写">](平面海报/0011-店铺速写.jpg) | 平面海报 · 11 店铺速写 | 拼贴排版、线稿、大留白 | 将蓝色建筑线稿叠在倾斜的条纹纸上。 | [Joy DESIGN · 小红书](https://www.xiaohongshu.com/discovery/item/68ca22e8000000001201f6b4) |
+| [<img src="平面海报/0012-花卉日历.jpg" width="140" alt="花卉日历">](平面海报/0012-花卉日历.jpg) | 平面海报 · 12 花卉日历 | 拼贴排版、圆点网格、荧光紫 | 用紫色圆点连接侧边标记和日期表。 | [Joy DESIGN · 小红书](https://www.xiaohongshu.com/discovery/item/68ca22e8000000001201f6b4) |
+| [<img src="平面海报/0013-绿色切片.jpg" width="140" alt="绿色切片">](平面海报/0013-绿色切片.jpg) | 平面海报 · 13 绿色切片 | 拼贴排版、竖向组图、纸张纹理 | 把四张近景压成左侧窄条，右上放花体字。 | [Joy DESIGN · 小红书](https://www.xiaohongshu.com/discovery/item/68ca22e8000000001201f6b4) |
+| [<img src="平面海报/0014-粉红手账.jpg" width="140" alt="粉红手账">](平面海报/0014-粉红手账.jpg) | 平面海报 · 14 粉红手账 | 拼贴排版、撕纸、荧光标记 | 沿段落逐行铺粉色底纹，右侧叠加小卡。 | [Joy DESIGN · 小红书](https://www.xiaohongshu.com/discovery/item/68ca22e8000000001201f6b4) |
+| [<img src="设计风格参考/0001-年度风格总览.jpg" width="140" alt="年度风格总览">](设计风格参考/0001-年度风格总览.jpg) | 设计风格参考 · 01 年度风格总览 | 风格对照、拼贴、封面 | 让各风格样例环绕年份标题，保留独立轮廓。 | [Jay的设计特辑 · 小红书](https://www.xiaohongshu.com/discovery/item/6a327754000000001602660b) |
+| [<img src="设计风格参考/0002-未来与材质.jpg" width="140" alt="未来与材质">](设计风格参考/0002-未来与材质.jpg) | 设计风格参考 · 02 未来与材质 | 风格对照、Y3K、材质混合 | 上排对照金属与虹彩，下排展示纸张和粗糙纹理。 | [Jay的设计特辑 · 小红书](https://www.xiaohongshu.com/discovery/item/6a327754000000001602660b) |
+| [<img src="设计风格参考/0003-手账与贴纸.jpg" width="140" alt="手账与贴纸">](设计风格参考/0003-手账与贴纸.jpg) | 设计风格参考 · 03 手账与贴纸 | 风格对照、手账拼贴、贴纸 | 将自由拼贴与整齐贴纸阵列上下对照。 | [Jay的设计特辑 · 小红书](https://www.xiaohongshu.com/discovery/item/6a327754000000001602660b) |
+| [<img src="设计风格参考/0004-复古与高饱和.jpg" width="140" alt="复古与高饱和">](设计风格参考/0004-复古与高饱和.jpg) | 设计风格参考 · 04 复古与高饱和 | 风格对照、复古、多巴胺配色 | 用相同网格比较低饱和复古与高饱和配色。 | [Jay的设计特辑 · 小红书](https://www.xiaohongshu.com/discovery/item/6a327754000000001602660b) |
+| [<img src="品牌视觉/0033-奶油肖像.jpg" width="140" alt="奶油肖像">](品牌视觉/0033-奶油肖像.jpg) | 品牌视觉 · 33 奶油肖像 | 甜点教学、食物摄影、酒红色 | 将人物下巴和奶油甜点贴近，取景框收紧到面部。 | [behance精选 · 小红书](https://www.xiaohongshu.com/discovery/item/697e0612000000000c034a05) |
+| [<img src="品牌视觉/0034-樱桃蛋糕.jpg" width="140" alt="樱桃蛋糕">](品牌视觉/0034-樱桃蛋糕.jpg) | 品牌视觉 · 34 樱桃蛋糕 | 甜点教学、静物摄影、菱格纹 | 用高脚盘托起锥形甜点，下方延续棋盘桌面。 | [behance精选 · 小红书](https://www.xiaohongshu.com/discovery/item/697e0612000000000c034a05) |
+| [<img src="品牌视觉/0035-甜点色谱.jpg" width="140" alt="甜点色谱">](品牌视觉/0035-甜点色谱.jpg) | 品牌视觉 · 35 甜点色谱 | 甜点教学、色卡、包装设计 | 以面积不同的色块区分主辅色，下排展示包装应用。 | [behance精选 · 小红书](https://www.xiaohongshu.com/discovery/item/697e0612000000000c034a05) |
+| [<img src="品牌视觉/0036-菱格人像.jpg" width="140" alt="菱格人像">](品牌视觉/0036-菱格人像.jpg) | 品牌视觉 · 36 菱格人像 | 甜点教学、图文混排、拱形框 | 在连续菱格里挖出拱形空间容纳人物。 | [behance精选 · 小红书](https://www.xiaohongshu.com/discovery/item/697e0612000000000c034a05) |
+| [<img src="品牌视觉/0037-甜点纸品.jpg" width="140" alt="甜点纸品">](品牌视觉/0037-甜点纸品.jpg) | 品牌视觉 · 37 甜点纸品 | 甜点教学、封套、竖向标签 | 用浅色窄封条截断连续的酒红菱格。 | [behance精选 · 小红书](https://www.xiaohongshu.com/discovery/item/697e0612000000000c034a05) |
+| [<img src="品牌视觉/0038-盒中人物.jpg" width="140" alt="盒中人物">](品牌视觉/0038-盒中人物.jpg) | 品牌视觉 · 38 盒中人物 | 甜点教学、框景、橄榄绿 | 将斜放的菱格卡片和红色方框人像上下对照。 | [behance精选 · 小红书](https://www.xiaohongshu.com/discovery/item/697e0612000000000c034a05) |
+| [<img src="品牌视觉/0039-蛋糕与钥匙孔.jpg" width="140" alt="蛋糕与钥匙孔">](品牌视觉/0039-蛋糕与钥匙孔.jpg) | 品牌视觉 · 39 蛋糕与钥匙孔 | 甜点教学、人像摄影、异形开窗 | 用钥匙孔轮廓引出下方卡片中的人物。 | [behance精选 · 小红书](https://www.xiaohongshu.com/discovery/item/697e0612000000000c034a05) |
+| [<img src="平面海报/0015-秋日信封.jpg" width="140" alt="秋日信封">](平面海报/0015-秋日信封.jpg) | 平面海报 · 15 秋日信封 | 开心果甜品、信笺、拼贴排版 | 把菜单和饮品卡插进绿色信封，封口放开心果图标。 | [油炸虾 · 小红书](https://www.xiaohongshu.com/discovery/item/6a9e8a81000000002b01c74e) |
+| [<img src="平面海报/0016-草地小人.jpg" width="140" alt="草地小人">](平面海报/0016-草地小人.jpg) | 平面海报 · 16 草地小人 | 开心果甜品、纸张纹理、微缩人物 | 用微小人物衬托中央双人剪影，留出大片浅色背景。 | [油炸虾 · 小红书](https://www.xiaohongshu.com/discovery/item/6a9e8a81000000002b01c74e) |
+| [<img src="平面海报/0017-餐桌拼贴.jpg" width="140" alt="餐桌拼贴">](平面海报/0017-餐桌拼贴.jpg) | 平面海报 · 17 餐桌拼贴 | 开心果甜品、非对称排版、英文散排 | 两张照片沿对角错开，短句填入空白。 | [油炸虾 · 小红书](https://www.xiaohongshu.com/discovery/item/6a9e8a81000000002b01c74e) |
+| [<img src="平面海报/0018-绿车与果粒.jpg" width="140" alt="绿车与果粒">](平面海报/0018-绿车与果粒.jpg) | 平面海报 · 18 绿车与果粒 | 开心果甜品、黑白背景、大留白 | 保留车身绿色，让圆点从照片向白底散开。 | [油炸虾 · 小红书](https://www.xiaohongshu.com/discovery/item/6a9e8a81000000002b01c74e) |
+| [<img src="平面海报/0019-甜品星空.jpg" width="140" alt="甜品星空">](平面海报/0019-甜品星空.jpg) | 平面海报 · 19 甜品星空 | 开心果甜品、黑色背景、插画 | 用黑色横带托起甜品，星点呼应顶部插画。 | [油炸虾 · 小红书](https://www.xiaohongshu.com/discovery/item/6a9e8a81000000002b01c74e) |
+| [<img src="平面海报/0020-橄榄叶窗.jpg" width="140" alt="橄榄叶窗">](平面海报/0020-橄榄叶窗.jpg) | 平面海报 · 20 橄榄叶窗 | 开心果甜品、植物剪贴、侧边注释 | 叶片沿左侧包围餐桌照，右侧排窄栏文字。 | [油炸虾 · 小红书](https://www.xiaohongshu.com/discovery/item/6a9e8a81000000002b01c74e) |
+| [<img src="平面海报/0021-开心果配料.jpg" width="140" alt="开心果配料">](平面海报/0021-开心果配料.jpg) | 平面海报 · 21 开心果配料 | 开心果甜品、标注线、俯拍 | 从碗中各配料引出细线，说明分布在外圈。 | [油炸虾 · 小红书](https://www.xiaohongshu.com/discovery/item/6a9e8a81000000002b01c74e) |
+| [<img src="平面海报/0022-圆点餐盘.jpg" width="140" alt="圆点餐盘">](平面海报/0022-圆点餐盘.jpg) | 平面海报 · 22 圆点餐盘 | 开心果甜品、圆点纹样、居中排版 | 让深棕圆点从边缘探入，中央突出浅色餐具。 | [油炸虾 · 小红书](https://www.xiaohongshu.com/discovery/item/6a9e8a81000000002b01c74e) |
+| [<img src="平面海报/0023-荧光绿菜单.jpg" width="140" alt="荧光绿菜单">](平面海报/0023-荧光绿菜单.jpg) | 平面海报 · 23 荧光绿菜单 | 开心果甜品、分栏、局部特写 | 左侧放大碗沿，右侧用窄幅叶片图收边。 | [油炸虾 · 小红书](https://www.xiaohongshu.com/discovery/item/6a9e8a81000000002b01c74e) |
+| [<img src="作品集排版/0001-唱片目录.jpg" width="140" alt="唱片目录">](作品集排版/0001-唱片目录.jpg) | 作品集排版 · 01 唱片目录 | 黑胶唱片、异形字标、跨页 | 把项目封面缩成唱片套，分列在展开的目录上。 | [Blue Labo · 小红书](https://www.xiaohongshu.com/discovery/item/6acf46d2000000001a031126) |
+| [<img src="作品集排版/0002-钓鱼插画封面.jpg" width="140" alt="钓鱼插画封面">](作品集排版/0002-钓鱼插画封面.jpg) | 作品集排版 · 02 钓鱼插画封面 | 黑胶唱片、蓝绿色、破框插画 | 让鱼竿弧线越出方形唱片套。 | [Blue Labo · 小红书](https://www.xiaohongshu.com/discovery/item/6acf46d2000000001a031126) |
+| [<img src="作品集排版/0003-钓鱼项目展开.jpg" width="140" alt="钓鱼项目展开">](作品集排版/0003-钓鱼项目展开.jpg) | 作品集排版 · 03 钓鱼项目展开 | 黑胶唱片、品牌延展、网格排版 | 将插画主体拆成图标，再展示提袋与纸品。 | [Blue Labo · 小红书](https://www.xiaohongshu.com/discovery/item/6acf46d2000000001a031126) |
+| [<img src="作品集排版/0004-蓝色肖像封面.jpg" width="140" alt="蓝色肖像封面">](作品集排版/0004-蓝色肖像封面.jpg) | 作品集排版 · 04 蓝色肖像封面 | 黑胶唱片、纯色底、人物插画 | 蓝色方框与黑色圆盘重叠，人物居中。 | [Blue Labo · 小红书](https://www.xiaohongshu.com/discovery/item/6acf46d2000000001a031126) |
+| [<img src="作品集排版/0005-肖像项目展开.jpg" width="140" alt="肖像项目展开">](作品集排版/0005-肖像项目展开.jpg) | 作品集排版 · 05 肖像项目展开 | 黑胶唱片、社交媒体、人物抠图 | 以蓝色帖子矩阵衔接人物原画与实拍。 | [Blue Labo · 小红书](https://www.xiaohongshu.com/discovery/item/6acf46d2000000001a031126) |
+| [<img src="作品集排版/0006-自然插画封面.jpg" width="140" alt="自然插画封面">](作品集排版/0006-自然插画封面.jpg) | 作品集排版 · 06 自然插画封面 | 黑胶唱片、自然插画、浅色底 | 横向风景延伸到唱片圆心附近。 | [Blue Labo · 小红书](https://www.xiaohongshu.com/discovery/item/6acf46d2000000001a031126) |
+| [<img src="作品集排版/0007-自然项目展开.jpg" width="140" alt="自然项目展开">](作品集排版/0007-自然项目展开.jpg) | 作品集排版 · 07 自然项目展开 | 黑胶唱片、过程稿、线描 | 并排放线稿和彩稿，再向下展示应用。 | [Blue Labo · 小红书](https://www.xiaohongshu.com/discovery/item/6acf46d2000000001a031126) |
+| [<img src="作品集排版/0008-橄榄绿封面.jpg" width="140" alt="橄榄绿封面">](作品集排版/0008-橄榄绿封面.jpg) | 作品集排版 · 08 橄榄绿封面 | 黑胶唱片、复古插画、装饰边框 | 将暗红插画嵌入橄榄色方框。 | [Blue Labo · 小红书](https://www.xiaohongshu.com/discovery/item/6acf46d2000000001a031126) |
+| [<img src="作品集排版/0009-复古项目展开.jpg" width="140" alt="复古项目展开">](作品集排版/0009-复古项目展开.jpg) | 作品集排版 · 09 复古项目展开 | 黑胶唱片、印刷品、包装设计 | 上方对照海报与说明，下方横排周边。 | [Blue Labo · 小红书](https://www.xiaohongshu.com/discovery/item/6acf46d2000000001a031126) |
+| [<img src="作品集排版/0010-建筑插画封面.jpg" width="140" alt="建筑插画封面">](作品集排版/0010-建筑插画封面.jpg) | 作品集排版 · 10 建筑插画封面 | 黑胶唱片、叙事插画、低饱和 | 让建筑立面占满封套，用白底分隔项目名。 | [Blue Labo · 小红书](https://www.xiaohongshu.com/discovery/item/6acf46d2000000001a031126) |
+| [<img src="作品集排版/0011-建筑项目展开.jpg" width="140" alt="建筑项目展开">](作品集排版/0011-建筑项目展开.jpg) | 作品集排版 · 11 建筑项目展开 | 黑胶唱片、场景插画、横向构图 | 展开横幅补充封面裁掉的建筑细节。 | [Blue Labo · 小红书](https://www.xiaohongshu.com/discovery/item/6acf46d2000000001a031126) |
+| [<img src="作品集排版/0012-深红封面.jpg" width="140" alt="深红封面">](作品集排版/0012-深红封面.jpg) | 作品集排版 · 12 深红封面 | 黑胶唱片、红黑配色、对称构图 | 用居中的小图案和细线突出深红封面。 | [Blue Labo · 小红书](https://www.xiaohongshu.com/discovery/item/6acf46d2000000001a031126) |
+| [<img src="作品集排版/0013-深红项目展开.jpg" width="140" alt="深红项目展开">](作品集排版/0013-深红项目展开.jpg) | 作品集排版 · 13 深红项目展开 | 黑胶唱片、线稿、空间应用 | 并置红色海报与黑白图形，末行展示陈列。 | [Blue Labo · 小红书](https://www.xiaohongshu.com/discovery/item/6acf46d2000000001a031126) |
+| [<img src="作品集排版/0014-人物场景封面.jpg" width="140" alt="人物场景封面">](作品集排版/0014-人物场景封面.jpg) | 作品集排版 · 14 人物场景封面 | 黑胶唱片、暖色插画、手写体 | 让暖色人物画面贴近黑胶圆心。 | [Blue Labo · 小红书](https://www.xiaohongshu.com/discovery/item/6acf46d2000000001a031126) |
+| [<img src="作品集排版/0015-人物项目展开.jpg" width="140" alt="人物项目展开">](作品集排版/0015-人物项目展开.jpg) | 作品集排版 · 15 人物项目展开 | 黑胶唱片、插画延展、照片拼贴 | 将场景插画拆成道具和人物，配合照片展示。 | [Blue Labo · 小红书](https://www.xiaohongshu.com/discovery/item/6acf46d2000000001a031126) |
+| [<img src="作品集排版/0016-金色字标封面.jpg" width="140" alt="金色字标封面">](作品集排版/0016-金色字标封面.jpg) | 作品集排版 · 16 金色字标封面 | 黑胶唱片、金属质感、字标 | 白色封套融入背景，右侧黑胶标出边界。 | [Blue Labo · 小红书](https://www.xiaohongshu.com/discovery/item/6acf46d2000000001a031126) |
+| [<img src="作品集排版/0017-字标项目展开.jpg" width="140" alt="字标项目展开">](作品集排版/0017-字标项目展开.jpg) | 作品集排版 · 17 字标项目展开 | 黑胶唱片、花体字、黑白对照 | 同一笔画分别展示黑色轮廓与金色质感。 | [Blue Labo · 小红书](https://www.xiaohongshu.com/discovery/item/6acf46d2000000001a031126) |
+| [<img src="作品集排版/0018-粉色人物封面.jpg" width="140" alt="粉色人物封面">](作品集排版/0018-粉色人物封面.jpg) | 作品集排版 · 18 粉色人物封面 | 黑胶唱片、浅灰底、人物插画 | 将人物集中在画面右侧，左侧保留浅灰空间。 | [Blue Labo · 小红书](https://www.xiaohongshu.com/discovery/item/6acf46d2000000001a031126) |
+| [<img src="作品集排版/0019-粉色项目展开.jpg" width="140" alt="粉色项目展开">](作品集排版/0019-粉色项目展开.jpg) | 作品集排版 · 19 粉色项目展开 | 黑胶唱片、角色设计、应用样机 | 先放大角色，再以小图展示多种应用。 | [Blue Labo · 小红书](https://www.xiaohongshu.com/discovery/item/6acf46d2000000001a031126) |
+| [<img src="作品集排版/0020-唱片目录尾页.jpg" width="140" alt="唱片目录尾页">](作品集排版/0020-唱片目录尾页.jpg) | 作品集排版 · 20 唱片目录尾页 | 黑胶唱片、手写字标、首尾呼应 | 将目录跨页重新放在中央，用签名收尾。 | [Blue Labo · 小红书](https://www.xiaohongshu.com/discovery/item/6acf46d2000000001a031126) |
+| [<img src="PPT版式/0017-材质作品集总览.jpg" width="140" alt="材质作品集总览">](PPT版式/0017-材质作品集总览.jpg) | PPT版式 · 17 材质作品集总览 | B229作品集、活页夹、酒红色 | 放大装订环封面，下排四格预览内页。 | [今天我PPT了呀 · 小红书](https://www.xiaohongshu.com/discovery/item/6a97fcfe000000002a02dec6) |
+| [<img src="PPT版式/0018-材质作品集尾页.jpg" width="140" alt="材质作品集尾页">](PPT版式/0018-材质作品集尾页.jpg) | PPT版式 · 18 材质作品集尾页 | B229作品集、毛皮纹理、花体字 | 在四张内页下方放大致谢页，呼应封面。 | [今天我PPT了呀 · 小红书](https://www.xiaohongshu.com/discovery/item/6a97fcfe000000002a02dec6) |
+| [<img src="PPT版式/0019-活页封面.jpg" width="140" alt="活页封面">](PPT版式/0019-活页封面.jpg) | PPT版式 · 19 活页封面 | B229作品集、金属装订、花体字 | 用一排装订环连接白纸和棕色毛皮。 | [今天我PPT了呀 · 小红书](https://www.xiaohongshu.com/discovery/item/6a97fcfe000000002a02dec6) |
+| [<img src="PPT版式/0020-自我介绍.jpg" width="140" alt="自我介绍">](PPT版式/0020-自我介绍.jpg) | PPT版式 · 20 自我介绍 | B229作品集、金属夹、肖像摄影 | 左侧夹住肖像，右侧酒红底排浅色说明。 | [今天我PPT了呀 · 小红书](https://www.xiaohongshu.com/discovery/item/6a97fcfe000000002a02dec6) |
+| [<img src="PPT版式/0021-作品目录.jpg" width="140" alt="作品目录">](PPT版式/0021-作品目录.jpg) | PPT版式 · 21 作品目录 | B229作品集、人物抠图、三栏排版 | 让人物站在目录色块右缘，三栏文字顶端对齐。 | [今天我PPT了呀 · 小红书](https://www.xiaohongshu.com/discovery/item/6a97fcfe000000002a02dec6) |
+| [<img src="PPT版式/0022-技能卡片.jpg" width="140" alt="技能卡片">](PPT版式/0022-技能卡片.jpg) | PPT版式 · 22 技能卡片 | B229作品集、酒红色、卡片排版 | 三张方卡横跨白纸与毛皮的交界线。 | [今天我PPT了呀 · 小红书](https://www.xiaohongshu.com/discovery/item/6a97fcfe000000002a02dec6) |
+| [<img src="PPT版式/0023-经历页.jpg" width="140" alt="经历页">](PPT版式/0023-经历页.jpg) | PPT版式 · 23 经历页 | B229作品集、活页夹、三栏排版 | 经历沿水平方向展开，右侧人物打破装订边界。 | [今天我PPT了呀 · 小红书](https://www.xiaohongshu.com/discovery/item/6a97fcfe000000002a02dec6) |
+| [<img src="平面海报/0024-瑞士海报总览.jpg" width="140" alt="瑞士海报总览">](平面海报/0024-瑞士海报总览.jpg) | 平面海报 · 24 瑞士海报总览 | 瑞士风、非对称网格、黑白灰 | 将五张方形海报错开半格，保留统一间距。 | [感知VCR · 小红书](https://www.xiaohongshu.com/discovery/item/6a182c2f000000000702e881) |
+| [<img src="平面海报/0025-黑白裁切.jpg" width="140" alt="黑白裁切">](平面海报/0025-黑白裁切.jpg) | 平面海报 · 25 黑白裁切 | 瑞士风、无衬线体、局部特写 | 上幅以横线分开标题与照片，下幅用色块遮挡照片。 | [感知VCR · 小红书](https://www.xiaohongshu.com/discovery/item/6a182c2f000000000702e881) |
+| [<img src="平面海报/0026-编号与圆框.jpg" width="140" alt="编号与圆框">](平面海报/0026-编号与圆框.jpg) | 平面海报 · 26 编号与圆框 | 瑞士风、编号列表、几何构成 | 将编号圈形放大为下一幅海报的外框。 | [感知VCR · 小红书](https://www.xiaohongshu.com/discovery/item/6a182c2f000000000702e881) |
+| [<img src="平面海报/0027-对角静物.jpg" width="140" alt="对角静物">](平面海报/0027-对角静物.jpg) | 平面海报 · 27 对角静物 | 瑞士风、大标题、对角构图 | 把黑白小图放在对角，中央留给三行短句。 | [感知VCR · 小红书](https://www.xiaohongshu.com/discovery/item/6a182c2f000000000702e881) |
 
 ## 怎么找参考
 
