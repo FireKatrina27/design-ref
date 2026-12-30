@@ -8,6 +8,11 @@
 - [年度总结拼贴](年度总结拼贴/) · 14 张，敘光LM
 - [页眉页脚](页眉页脚/) · 16 张，阿冲设计便签（含 2 张宣传页）
 - [法式复古排版](法式复古排版/) · 5 张，头上有犄角哦
+- [半透明叠纸版式](半透明叠纸版式/) · 8 张，寂见视觉设计
+- [品牌视觉](品牌视觉/) · 8 张，Blue Labo
+- [照片转插画](照片转插画/) · 6 张，瞌睡莲
+- [旅行手帐贴纸](旅行手帐贴纸/) · 5 张，carolinaaafy
+- [极简图形提炼](极简图形提炼/) · 13 张，HIKARIHO
 
 ## 图片索引
 
@@ -58,6 +63,46 @@
 | [<img src="法式复古排版/0003-浮雕字与邮票.jpg" width="140" alt="浮雕字与邮票">](法式复古排版/0003-浮雕字与邮票.jpg) | 法式复古排版 · 03 浮雕字与邮票 | 同色压印、邮票齿边、中轴排版 | 让同色大字占据上方，两张齿边横图沿中轴排列。 | [头上有犄角哦 · 小红书](https://www.xiaohongshu.com/discovery/item/6a7bef40000000003302c226) |
 | [<img src="法式复古排版/0004-窗景明信片.jpg" width="140" alt="窗景明信片">](法式复古排版/0004-窗景明信片.jpg) | 法式复古排版 · 04 窗景明信片 | 大小对比、竖排文字、邮票齿边 | 用下方小邮票呼应大幅窗景，竖排边注填补左侧空白。 | [头上有犄角哦 · 小红书](https://www.xiaohongshu.com/discovery/item/6a7bef40000000003302c226) |
 | [<img src="法式复古排版/0005-椭圆静物卡.jpg" width="140" alt="椭圆静物卡">](法式复古排版/0005-椭圆静物卡.jpg) | 法式复古排版 · 05 椭圆静物卡 | 椭圆画框、压花边框、大留白 | 把静物裁进椭圆，标题与手写落款沿同一中轴对齐。 | [头上有犄角哦 · 小红书](https://www.xiaohongshu.com/discovery/item/6a7bef40000000003302c226) |
+| [<img src="半透明叠纸版式/0001-黑白毛边.jpg" width="140" alt="黑白毛边">](半透明叠纸版式/0001-黑白毛边.jpg) | 半透明叠纸版式 · 01 黑白毛边 | 硫酸纸、回形针、黑白对比 | 让墨色毛边透过上层纸，图标落在浅色区域。 | [寂见视觉设计 · 小红书](https://www.xiaohongshu.com/discovery/item/6a6998cb000000001101ac0f) |
+| [<img src="半透明叠纸版式/0002-婚纱与姓名.jpg" width="140" alt="婚纱与姓名">](半透明叠纸版式/0002-婚纱与姓名.jpg) | 半透明叠纸版式 · 02 婚纱与姓名 | 硫酸纸、人像摄影、白色字标 | 将姓名放在裙摆暗部，底部小字移出照片。 | [寂见视觉设计 · 小红书](https://www.xiaohongshu.com/discovery/item/6a6998cb000000001101ac0f) |
+| [<img src="半透明叠纸版式/0003-棕色字样.jpg" width="140" alt="棕色字样">](半透明叠纸版式/0003-棕色字样.jpg) | 半透明叠纸版式 · 03 棕色字样 | 硫酸纸、衬线体、字号对比 | 放大底图字母并裁切，前景保留完整字标。 | [寂见视觉设计 · 小红书](https://www.xiaohongshu.com/discovery/item/6a6998cb000000001101ac0f) |
+| [<img src="半透明叠纸版式/0004-折痕卡片.jpg" width="140" alt="折痕卡片">](半透明叠纸版式/0004-折痕卡片.jpg) | 半透明叠纸版式 · 04 折痕卡片 | 硫酸纸、花体字、折痕 | 以横向折痕分出标题、说明和落款。 | [寂见视觉设计 · 小红书](https://www.xiaohongshu.com/discovery/item/6a6998cb000000001101ac0f) |
+| [<img src="半透明叠纸版式/0005-室内光影.jpg" width="140" alt="室内光影">](半透明叠纸版式/0005-室内光影.jpg) | 半透明叠纸版式 · 05 室内光影 | 硫酸纸、暖棕色、居中排版 | 右移文字层，露出左侧灯具和木框。 | [寂见视觉设计 · 小红书](https://www.xiaohongshu.com/discovery/item/6a6998cb000000001101ac0f) |
+| [<img src="半透明叠纸版式/0006-四月相册.jpg" width="140" alt="四月相册">](半透明叠纸版式/0006-四月相册.jpg) | 半透明叠纸版式 · 06 四月相册 | 硫酸纸、照片拼贴、回形针 | 左上小照片保留深色，底层照片统一淡化。 | [寂见视觉设计 · 小红书](https://www.xiaohongshu.com/discovery/item/6a6998cb000000001101ac0f) |
+| [<img src="半透明叠纸版式/0007-咖啡小卡.jpg" width="140" alt="咖啡小卡">](半透明叠纸版式/0007-咖啡小卡.jpg) | 半透明叠纸版式 · 07 咖啡小卡 | 硫酸纸、墨绿色、双栏 | 略微旋转半透纸，让两栏文字落在深绿底上。 | [寂见视觉设计 · 小红书](https://www.xiaohongshu.com/discovery/item/6a6998cb000000001101ac0f) |
+| [<img src="半透明叠纸版式/0008-微笑人像.jpg" width="140" alt="微笑人像">](半透明叠纸版式/0008-微笑人像.jpg) | 半透明叠纸版式 · 08 微笑人像 | 硫酸纸、酒红色、人像摄影 | 让发梢露在纸外，底部色块呼应人物服装。 | [寂见视觉设计 · 小红书](https://www.xiaohongshu.com/discovery/item/6a6998cb000000001101ac0f) |
+| [<img src="品牌视觉/0001-LOEWE南瓜.jpg" width="140" alt="LOEWE南瓜">](品牌视觉/0001-LOEWE南瓜.jpg) | 品牌视觉 · 01 LOEWE南瓜 | Natural Fantasy、自然插画、橙绿色、包装设计 | 从藤蔓长图中截取不同南瓜，适配横竖卡片。 | [Blue Labo · 小红书](https://www.xiaohongshu.com/discovery/item/6a586f5b000000000100c508) |
+| [<img src="品牌视觉/0002-AMAN沙漠.jpg" width="140" alt="AMAN沙漠">](品牌视觉/0002-AMAN沙漠.jpg) | 品牌视觉 · 02 AMAN沙漠 | Natural Fantasy、自然插画、冷暖对比、摄影拼贴 | 用沙色衔接彩色插画与下方建筑照片。 | [Blue Labo · 小红书](https://www.xiaohongshu.com/discovery/item/6a586f5b000000000100c508) |
+| [<img src="品牌视觉/0003-遗失章节计划.jpg" width="140" alt="遗失章节计划">](品牌视觉/0003-遗失章节计划.jpg) | 品牌视觉 · 03 遗失章节计划 | Natural Fantasy、自然插画、手提袋、森林绿 | 从深绿森林里提取浅色飞鸟，单独印在提袋上。 | [Blue Labo · 小红书](https://www.xiaohongshu.com/discovery/item/6a586f5b000000000100c508) |
+| [<img src="品牌视觉/0004-草木山野.jpg" width="140" alt="草木山野">](品牌视觉/0004-草木山野.jpg) | 品牌视觉 · 04 草木山野 | Natural Fantasy、自然插画、横幅、同色系 | 保持横幅比例和文字位置，替换山景色调展示系列变化。 | [Blue Labo · 小红书](https://www.xiaohongshu.com/discovery/item/6a586f5b000000000100c508) |
+| [<img src="品牌视觉/0005-Diptyque水鸟.jpg" width="140" alt="Diptyque水鸟">](品牌视觉/0005-Diptyque水鸟.jpg) | 品牌视觉 · 05 Diptyque水鸟 | Natural Fantasy、自然插画、手提袋、线描 | 将彩色池塘转为袋面线稿，旁边保留彩色小卡。 | [Blue Labo · 小红书](https://www.xiaohongshu.com/discovery/item/6a586f5b000000000100c508) |
+| [<img src="品牌视觉/0006-RIMOWA竹林.jpg" width="140" alt="RIMOWA竹林">](品牌视觉/0006-RIMOWA竹林.jpg) | 品牌视觉 · 06 RIMOWA竹林 | Natural Fantasy、自然插画、框景、品牌延展 | 在竹林里嵌入竖幅风景，沿用到下方卡片。 | [Blue Labo · 小红书](https://www.xiaohongshu.com/discovery/item/6a586f5b000000000100c508) |
+| [<img src="品牌视觉/0007-GANNI樱桃.jpg" width="140" alt="GANNI樱桃">](品牌视觉/0007-GANNI樱桃.jpg) | 品牌视觉 · 07 GANNI樱桃 | Natural Fantasy、自然插画、高饱和、海报 | 从人物插画中提取樱桃，在粉绿底色上重复使用。 | [Blue Labo · 小红书](https://www.xiaohongshu.com/discovery/item/6a586f5b000000000100c508) |
+| [<img src="品牌视觉/0008-青丝缠指.jpg" width="140" alt="青丝缠指">](品牌视觉/0008-青丝缠指.jpg) | 品牌视觉 · 08 青丝缠指 | Natural Fantasy、自然插画、多屏展示、暖橙色 | 横屏展示山景，竖屏截取人物与编发动作。 | [Blue Labo · 小红书](https://www.xiaohongshu.com/discovery/item/6a586f5b000000000100c508) |
+| [<img src="照片转插画/0001-高架蒸汽列车.jpg" width="140" alt="高架蒸汽列车">](照片转插画/0001-高架蒸汽列车.jpg) | 照片转插画 · 01 高架蒸汽列车 | 照片转绘、刺绣、手写体 | 用蓬松白线模拟蒸汽，沿桥拱重复针脚。 | [瞌睡莲 · 小红书](https://www.xiaohongshu.com/discovery/item/6a78fde5000000000502047d) |
+| [<img src="照片转插画/0002-山林湖泊.jpg" width="140" alt="山林湖泊">](照片转插画/0002-山林湖泊.jpg) | 照片转插画 · 02 山林湖泊 | 照片转绘、刺绣、低饱和 | 用深色树群围住湖面，留出浅色山脊。 | [瞌睡莲 · 小红书](https://www.xiaohongshu.com/discovery/item/6a78fde5000000000502047d) |
+| [<img src="照片转插画/0003-街角郁金香.jpg" width="140" alt="街角郁金香">](照片转插画/0003-街角郁金香.jpg) | 照片转插画 · 03 街角郁金香 | 照片转绘、刺绣、红绿配色 | 将花朵放大成红色线结，压低楼群对比度。 | [瞌睡莲 · 小红书](https://www.xiaohongshu.com/discovery/item/6a78fde5000000000502047d) |
+| [<img src="照片转插画/0004-红色电话亭.jpg" width="140" alt="红色电话亭">](照片转插画/0004-红色电话亭.jpg) | 照片转插画 · 04 红色电话亭 | 照片转绘、折纸、高饱和 | 以深浅红色切面重构亭壁，保留黑色听筒。 | [瞌睡莲 · 小红书](https://www.xiaohongshu.com/discovery/item/6a78fde5000000000502047d) |
+| [<img src="照片转插画/0005-折纸列车.jpg" width="140" alt="折纸列车">](照片转插画/0005-折纸列车.jpg) | 照片转插画 · 05 折纸列车 | 照片转绘、折纸、几何切面 | 用多边形拼合山体，让白烟突破轮廓。 | [瞌睡莲 · 小红书](https://www.xiaohongshu.com/discovery/item/6a78fde5000000000502047d) |
+| [<img src="照片转插画/0006-窗边抹茶.jpg" width="140" alt="窗边抹茶">](照片转插画/0006-窗边抹茶.jpg) | 照片转插画 · 06 窗边抹茶 | 照片转绘、折纸、光影 | 用半透明绿色切面区分玻璃杯和叶片。 | [瞌睡莲 · 小红书](https://www.xiaohongshu.com/discovery/item/6a78fde5000000000502047d) |
+| [<img src="旅行手帐贴纸/0001-粉伞小店.jpg" width="140" alt="粉伞小店">](旅行手帐贴纸/0001-粉伞小店.jpg) | 旅行手帐贴纸 · 01 粉伞小店 | 照片转绘、剪纸、白边贴纸 | 把伞、人物和柜台拆开，仍保留左侧完整场景。 | [carolinaaafy · 小红书](https://www.xiaohongshu.com/discovery/item/6a78b4950000000029031124) |
+| [<img src="旅行手帐贴纸/0002-雪地售货机.jpg" width="140" alt="雪地售货机">](旅行手帐贴纸/0002-雪地售货机.jpg) | 旅行手帐贴纸 · 02 雪地售货机 | 照片转绘、剪纸、薄荷绿 | 用相同绿色连接售货机和不同高度的松树。 | [carolinaaafy · 小红书](https://www.xiaohongshu.com/discovery/item/6a78b4950000000029031124) |
+| [<img src="旅行手帐贴纸/0003-雪中巴士.jpg" width="140" alt="雪中巴士">](旅行手帐贴纸/0003-雪中巴士.jpg) | 旅行手帐贴纸 · 03 雪中巴士 | 照片转绘、剪纸、红色点缀 | 保留车身红线，路牌与雪松独立成组。 | [carolinaaafy · 小红书](https://www.xiaohongshu.com/discovery/item/6a78b4950000000029031124) |
+| [<img src="旅行手帐贴纸/0004-林间木屋.jpg" width="140" alt="林间木屋">](旅行手帐贴纸/0004-林间木屋.jpg) | 旅行手帐贴纸 · 04 林间木屋 | 照片转绘、剪纸、冷暖对比 | 用深蓝树干遮挡暖黄窗户，右侧拆出灯与屋顶。 | [carolinaaafy · 小红书](https://www.xiaohongshu.com/discovery/item/6a78b4950000000029031124) |
+| [<img src="旅行手帐贴纸/0005-海边小径.jpg" width="140" alt="海边小径">](旅行手帐贴纸/0005-海边小径.jpg) | 旅行手帐贴纸 · 05 海边小径 | 照片转绘、剪纸、透视构图 | 用红褐色弯道引向海边，再将路径单独做成贴纸。 | [carolinaaafy · 小红书](https://www.xiaohongshu.com/discovery/item/6a78b4950000000029031124) |
+| [<img src="极简图形提炼/0001-白鸭涟漪.jpg" width="140" alt="白鸭涟漪">](极简图形提炼/0001-白鸭涟漪.jpg) | 极简图形提炼 · 01 白鸭涟漪 | 照片转绘、负空间、弧线 | 用断开的绿弧围出水纹，橙色小点标记鸭嘴。 | [HIKARIHO · 小红书](https://www.xiaohongshu.com/discovery/item/6a743ecd0000000022010950) |
+| [<img src="极简图形提炼/0002-彩球倒影.jpg" width="140" alt="彩球倒影">](极简图形提炼/0002-彩球倒影.jpg) | 极简图形提炼 · 02 彩球倒影 | 照片转绘、圆形、镜像 | 以横线为水面，下方复制浅色倒影。 | [HIKARIHO · 小红书](https://www.xiaohongshu.com/discovery/item/6a743ecd0000000022010950) |
+| [<img src="极简图形提炼/0003-红蓝斗鱼.jpg" width="140" alt="红蓝斗鱼">](极简图形提炼/0003-红蓝斗鱼.jpg) | 极简图形提炼 · 03 红蓝斗鱼 | 照片转绘、色块、斜向构图 | 用一大一小两块颜色表现尾鳍和头部。 | [HIKARIHO · 小红书](https://www.xiaohongshu.com/discovery/item/6a743ecd0000000022010950) |
+| [<img src="极简图形提炼/0004-公园野餐.jpg" width="140" alt="公园野餐">](极简图形提炼/0004-公园野餐.jpg) | 极简图形提炼 · 04 公园野餐 | 照片转绘、有机形、色彩提取 | 将树丛压缩为深绿轮廓，用浅粉色点代替人群。 | [HIKARIHO · 小红书](https://www.xiaohongshu.com/discovery/item/6a743ecd0000000022010950) |
+| [<img src="极简图形提炼/0005-海边泳池.jpg" width="140" alt="海边泳池">](极简图形提炼/0005-海边泳池.jpg) | 极简图形提炼 · 05 海边泳池 | 照片转绘、水平线、几何色块 | 用疏密不同的蓝线表现海浪，泳池保留平整色块。 | [HIKARIHO · 小红书](https://www.xiaohongshu.com/discovery/item/6a743ecd0000000022010950) |
+| [<img src="极简图形提炼/0006-水族馆剪影.jpg" width="140" alt="水族馆剪影">](极简图形提炼/0006-水族馆剪影.jpg) | 极简图形提炼 · 06 水族馆剪影 | 照片转绘、负空间、深蓝色 | 将两个人影缩成短竖条，突出水族箱尺度。 | [HIKARIHO · 小红书](https://www.xiaohongshu.com/discovery/item/6a743ecd0000000022010950) |
+| [<img src="极简图形提炼/0007-弯道巴士.jpg" width="140" alt="弯道巴士">](极简图形提炼/0007-弯道巴士.jpg) | 极简图形提炼 · 07 弯道巴士 | 照片转绘、单点透视、几何构成 | 让两侧墙面向小巴士收拢，路灯逐级缩小。 | [HIKARIHO · 小红书](https://www.xiaohongshu.com/discovery/item/6a743ecd0000000022010950) |
+| [<img src="极简图形提炼/0008-相依的猫.jpg" width="140" alt="相依的猫">](极简图形提炼/0008-相依的猫.jpg) | 极简图形提炼 · 08 相依的猫 | 照片转绘、正负形、暖灰色 | 用互相嵌合的曲线表现两只猫蜷卧的姿态。 | [HIKARIHO · 小红书](https://www.xiaohongshu.com/discovery/item/6a743ecd0000000022010950) |
+| [<img src="极简图形提炼/0009-街边骑行.jpg" width="140" alt="街边骑行">](极简图形提炼/0009-街边骑行.jpg) | 极简图形提炼 · 09 街边骑行 | 照片转绘、水平构图、动感模糊 | 用橙色方格概括货架，横向拖影表现车速。 | [HIKARIHO · 小红书](https://www.xiaohongshu.com/discovery/item/6a743ecd0000000022010950) |
+| [<img src="极简图形提炼/0010-悬球装置.jpg" width="140" alt="悬球装置">](极简图形提炼/0010-悬球装置.jpg) | 极简图形提炼 · 10 悬球装置 | 照片转绘、半透明材质、圆形 | 以细竖线交代悬挂高度，让半透明圆形相互叠压。 | [HIKARIHO · 小红书](https://www.xiaohongshu.com/discovery/item/6a743ecd0000000022010950) |
+| [<img src="极简图形提炼/0011-窗前观景.jpg" width="140" alt="窗前观景">](极简图形提炼/0011-窗前观景.jpg) | 极简图形提炼 · 11 窗前观景 | 照片转绘、框景、剪影 | 用深色矩形框住层叠绿景，前景仅留两个人影。 | [HIKARIHO · 小红书](https://www.xiaohongshu.com/discovery/item/6a743ecd0000000022010950) |
+| [<img src="极简图形提炼/0012-长椅小憩.jpg" width="140" alt="长椅小憩">](极简图形提炼/0012-长椅小憩.jpg) | 极简图形提炼 · 12 长椅小憩 | 照片转绘、线性构图、几何色块 | 用折起的浅蓝三角形表现膝盖，长椅只留细线。 | [HIKARIHO · 小红书](https://www.xiaohongshu.com/discovery/item/6a743ecd0000000022010950) |
+| [<img src="极简图形提炼/0013-水边芦苇.jpg" width="140" alt="水边芦苇">](极简图形提炼/0013-水边芦苇.jpg) | 极简图形提炼 · 13 水边芦苇 | 照片转绘、弧线、大留白 | 用尖长叶片与蓝色横弧形成方向对比。 | [HIKARIHO · 小红书](https://www.xiaohongshu.com/discovery/item/6a743ecd0000000022010950) |
 
 ## 怎么找参考
 
