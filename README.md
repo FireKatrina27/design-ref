@@ -9,7 +9,8 @@
 - [页眉页脚](页眉页脚/) · 16 张，阿冲设计便签（含 2 张宣传页）
 - [法式复古排版](法式复古排版/) · 5 张，头上有犄角哦
 - [半透明叠纸版式](半透明叠纸版式/) · 8 张，寂见视觉设计
-- [品牌视觉](品牌视觉/) · 20 张，Blue Labo 8 张、STAR CHU 品牌手册 6 张、四时之序 6 张
+- [品牌视觉](品牌视觉/) · 32 张，Blue Labo 8 张、STAR CHU 品牌手册 6 张、四时之序 6 张、Burberry 12 张（含 1 张会员宣传页）
+- [包装设计](包装设计/) · 13 张，Mu Form 香薰
 - [照片转插画](照片转插画/) · 6 张，瞌睡莲
 - [旅行手帐贴纸](旅行手帐贴纸/) · 5 张，carolinaaafy
 - [极简图形提炼](极简图形提炼/) · 13 张，HIKARIHO
@@ -139,6 +140,31 @@
 | [<img src="品牌视觉/0018-四时之序风景与花瓣.jpg" width="140" alt="四时之序风景与花瓣">](品牌视觉/0018-四时之序风景与花瓣.jpg) | 品牌视觉 · 18 四时之序风景与花瓣 | 品牌手册、香水、三联画、半透明材质、图文叠压 | 将三幅风景裁成等宽竖图，统一把短标题放在画面下部。 | [啾啾在赶工 · 小红书](https://www.xiaohongshu.com/discovery/item/6a3e63d6000000001503f6da) |
 | [<img src="品牌视觉/0019-四时之序山城与香水.jpg" width="140" alt="四时之序山城与香水">](品牌视觉/0019-四时之序山城与香水.jpg) | 品牌视觉 · 19 四时之序山城与香水 | 品牌手册、香水、风景留白、产品陈列、四栏排版 | 在山城上方的天空排文案，下方让香水瓶跨出各自的照片边框。 | [啾啾在赶工 · 小红书](https://www.xiaohongshu.com/discovery/item/6a3e63d6000000001503f6da) |
 | [<img src="品牌视觉/0020-四时之序香水系列总览.jpg" width="140" alt="四时之序香水系列总览">](品牌视觉/0020-四时之序香水系列总览.jpg) | 品牌视觉 · 20 四时之序香水系列总览 | 品牌手册、香水、产品抠图、卡片排版、深浅对比 | 以深绿湖面衬托三张浅色原料卡，瓶身压在卡片右下角。 | [啾啾在赶工 · 小红书](https://www.xiaohongshu.com/discovery/item/6a3e63d6000000001503f6da) |
+| [<img src="包装设计/0001-MuForm-系列总览.jpg" width="140" alt="Mu Form 系列总览">](包装设计/0001-MuForm-系列总览.jpg) | 包装设计 · 01 Mu Form 系列总览 | 香薰、纸张纹理、产品矩阵 | 用深色底托起浅色包装，上方留给竖排字标。 | [粗盐巴拉拉(Magic Lala) · 小红书](https://www.xiaohongshu.com/discovery/item/6a0da3100000000037035a1e) |
+| [<img src="包装设计/0002-MuForm-双瓶石台.jpg" width="140" alt="Mu Form 双瓶石台">](包装设计/0002-MuForm-双瓶石台.jpg) | 包装设计 · 02 Mu Form 双瓶石台 | 香薰、米灰色、静物摄影 | 用高低石台错开瓶身，圆石瓶盖呼应背景轮廓。 | [粗盐巴拉拉(Magic Lala) · 小红书](https://www.xiaohongshu.com/discovery/item/6a0da3100000000037035a1e) |
+| [<img src="包装设计/0003-MuForm-材质情绪板.jpg" width="140" alt="Mu Form 材质情绪板">](包装设计/0003-MuForm-材质情绪板.jpg) | 包装设计 · 03 Mu Form 材质情绪板 | 香薰、水墨、非对称排版 | 将岩石纹理和枯木照片分散在四周，中央留给说明。 | [粗盐巴拉拉(Magic Lala) · 小红书](https://www.xiaohongshu.com/discovery/item/6a0da3100000000037035a1e) |
+| [<img src="包装设计/0004-MuForm-无声字标.jpg" width="140" alt="Mu Form 无声字标">](包装设计/0004-MuForm-无声字标.jpg) | 包装设计 · 04 Mu Form 无声字标 | 香薰、极简留白、竖排字标 | 缩小字标置于暖灰底中央，突出笔画间的疏密。 | [粗盐巴拉拉(Magic Lala) · 小红书](https://www.xiaohongshu.com/discovery/item/6a0da3100000000037035a1e) |
+| [<img src="包装设计/0005-MuForm-香型分布.jpg" width="140" alt="Mu Form 香型分布">](包装设计/0005-MuForm-香型分布.jpg) | 包装设计 · 05 Mu Form 香型分布 | 香薰、信息图、坐标轴 | 让四种香型分列轴线两端，以黑点标示各系列的位置。 | [粗盐巴拉拉(Magic Lala) · 小红书](https://www.xiaohongshu.com/discovery/item/6a0da3100000000037035a1e) |
+| [<img src="包装设计/0006-MuForm-叠石纸盒.jpg" width="140" alt="Mu Form 叠石纸盒">](包装设计/0006-MuForm-叠石纸盒.jpg) | 包装设计 · 06 Mu Form 叠石纸盒 | 香薰、水墨、双面展示 | 并排展示满幅叠石图案与仅留小字标的盒面。 | [粗盐巴拉拉(Magic Lala) · 小红书](https://www.xiaohongshu.com/discovery/item/6a0da3100000000037035a1e) |
+| [<img src="包装设计/0007-MuForm-软管与膏体.jpg" width="140" alt="Mu Form 软管与膏体">](包装设计/0007-MuForm-软管与膏体.jpg) | 包装设计 · 07 Mu Form 软管与膏体 | 香薰、斜向构图、硬阴影 | 沿管身一侧铺开白色膏体，用阴影区分两种白色材质。 | [粗盐巴拉拉(Magic Lala) · 小红书](https://www.xiaohongshu.com/discovery/item/6a0da3100000000037035a1e) |
+| [<img src="包装设计/0008-MuForm-手持香氛.jpg" width="140" alt="Mu Form 手持香氛">](包装设计/0008-MuForm-手持香氛.jpg) | 包装设计 · 08 Mu Form 手持香氛 | 香薰、逆光、人物剪影 | 用颈部轮廓和手指围出亮区，让瓶身标签清晰可见。 | [粗盐巴拉拉(Magic Lala) · 小红书](https://www.xiaohongshu.com/discovery/item/6a0da3100000000037035a1e) |
+| [<img src="包装设计/0009-MuForm-圆石瓶盖.jpg" width="140" alt="Mu Form 圆石瓶盖">](包装设计/0009-MuForm-圆石瓶盖.jpg) | 包装设计 · 09 Mu Form 圆石瓶盖 | 香薰、中轴排版、玻璃展台 | 用透明横板隔开瓶身和石柱，突出深色圆石瓶盖。 | [粗盐巴拉拉(Magic Lala) · 小红书](https://www.xiaohongshu.com/discovery/item/6a0da3100000000037035a1e) |
+| [<img src="包装设计/0010-MuForm-岩隙香瓶.jpg" width="140" alt="Mu Form 岩隙香瓶">](包装设计/0010-MuForm-岩隙香瓶.jpg) | 包装设计 · 10 Mu Form 岩隙香瓶 | 香薰、明暗对比、框景 | 让两块深色岩石形成缺口，瓶身对准背景最亮处。 | [粗盐巴拉拉(Magic Lala) · 小红书](https://www.xiaohongshu.com/discovery/item/6a0da3100000000037035a1e) |
+| [<img src="包装设计/0011-MuForm-墨色双盒.jpg" width="140" alt="Mu Form 墨色双盒">](包装设计/0011-MuForm-墨色双盒.jpg) | 包装设计 · 11 Mu Form 墨色双盒 | 香薰、笔触、交错陈列 | 将两款墨色图案放在不同高度，留出盒面小字的位置。 | [粗盐巴拉拉(Magic Lala) · 小红书](https://www.xiaohongshu.com/discovery/item/6a0da3100000000037035a1e) |
+| [<img src="包装设计/0012-MuForm-直立软管.jpg" width="140" alt="Mu Form 直立软管">](包装设计/0012-MuForm-直立软管.jpg) | 包装设计 · 12 Mu Form 直立软管 | 香薰、单品摄影、侧光 | 将管身竖直居中，用侧向长阴影衬托底部黑盖。 | [粗盐巴拉拉(Magic Lala) · 小红书](https://www.xiaohongshu.com/discovery/item/6a0da3100000000037035a1e) |
+| [<img src="包装设计/0013-MuForm-斜倚纸盒.jpg" width="140" alt="Mu Form 斜倚纸盒">](包装设计/0013-MuForm-斜倚纸盒.jpg) | 包装设计 · 13 Mu Form 斜倚纸盒 | 香薰、斜向光影、叠石 | 实物白石托起倾斜纸盒，呼应盒面黑色叠石。 | [粗盐巴拉拉(Magic Lala) · 小红书](https://www.xiaohongshu.com/discovery/item/6a0da3100000000037035a1e) |
+| [<img src="品牌视觉/0021-Burberry-手册封面.jpg" width="140" alt="Burberry 手册封面">](品牌视觉/0021-Burberry-手册封面.jpg) | 品牌视觉 · 21 Burberry 手册封面 | 品牌手册、骑士徽标、蓝白配色 | 上半页用蓝底白徽标，下半页用括号框住手册标题。 | [SOOdesign · 小红书](https://www.xiaohongshu.com/discovery/item/68b172a0000000001d00fd97) |
+| [<img src="品牌视觉/0022-Burberry-格纹目录.jpg" width="140" alt="Burberry 格纹目录">](品牌视觉/0022-Burberry-格纹目录.jpg) | 品牌视觉 · 22 Burberry 格纹目录 | 品牌手册、三栏目录、骑士徽标 | 格纹横幅连接标志页与目录，三栏文字共用一条起始线。 | [SOOdesign · 小红书](https://www.xiaohongshu.com/discovery/item/68b172a0000000001d00fd97) |
+| [<img src="品牌视觉/0023-Burberry-品牌沿革.jpg" width="140" alt="Burberry 品牌沿革">](品牌视觉/0023-Burberry-品牌沿革.jpg) | 品牌视觉 · 23 Burberry 品牌沿革 | 品牌手册、复古格纹、档案肖像 | 用格纹围住章节标题，下方并列历史插画和创始人肖像。 | [SOOdesign · 小红书](https://www.xiaohongshu.com/discovery/item/68b172a0000000001d00fd97) |
+| [<img src="品牌视觉/0024-Burberry-艺术总监.jpg" width="140" alt="Burberry 艺术总监">](品牌视觉/0024-Burberry-艺术总监.jpg) | 品牌视觉 · 24 Burberry 艺术总监 | 品牌手册、超大标题、蓝色静物 | 人像部分遮住衬线标题，下方用两幅蓝色产品照承接。 | [SOOdesign · 小红书](https://www.xiaohongshu.com/discovery/item/68b172a0000000001d00fd97) |
+| [<img src="品牌视觉/0025-Burberry-推广与色谱.jpg" width="140" alt="Burberry 推广与色谱">](品牌视觉/0025-Burberry-推广与色谱.jpg) | 品牌视觉 · 25 Burberry 推广与色谱 | 品牌手册、色卡、蓝色格纹 | 将色卡宽度按主次拉开，底部用整条品牌蓝展示白色徽标。 | [SOOdesign · 小红书](https://www.xiaohongshu.com/discovery/item/68b172a0000000001d00fd97) |
+| [<img src="品牌视觉/0026-Burberry-字母纹样.jpg" width="140" alt="Burberry 字母纹样">](品牌视觉/0026-Burberry-字母纹样.jpg) | 品牌视觉 · 26 Burberry 字母纹样 | 品牌手册、重复图案、画册跨页 | 先展示方形纹样色样，再用跨页呈现连续铺排效果。 | [SOOdesign · 小红书](https://www.xiaohongshu.com/discovery/item/68b172a0000000001d00fd97) |
+| [<img src="品牌视觉/0027-Burberry-设计理念.jpg" width="140" alt="Burberry 设计理念">](品牌视觉/0027-Burberry-设计理念.jpg) | 品牌视觉 · 27 Burberry 设计理念 | 品牌手册、大留白、画册样机 | 将标题和说明放在米色底的对角，下接服装摄影跨页。 | [SOOdesign · 小红书](https://www.xiaohongshu.com/discovery/item/68b172a0000000001d00fd97) |
+| [<img src="品牌视觉/0028-Burberry-传统与现代.jpg" width="140" alt="Burberry 传统与现代">](品牌视觉/0028-Burberry-传统与现代.jpg) | 品牌视觉 · 28 Burberry 传统与现代 | 品牌手册、双图并置、蓝绿配色 | 将两张局部特写等宽并排，让格纹从背景延续到包面。 | [SOOdesign · 小红书](https://www.xiaohongshu.com/discovery/item/68b172a0000000001d00fd97) |
+| [<img src="品牌视觉/0029-Burberry-几何纹样矩阵.jpg" width="140" alt="Burberry 几何纹样矩阵">](品牌视觉/0029-Burberry-几何纹样矩阵.jpg) | 品牌视觉 · 29 Burberry 几何纹样矩阵 | 品牌手册、图案变体、红金配色 | 上方放大三种纹理，下方用六宫格比较重复单元。 | [SOOdesign · 小红书](https://www.xiaohongshu.com/discovery/item/68b172a0000000001d00fd97) |
+| [<img src="品牌视觉/0030-Burberry-蓝色秀场.jpg" width="140" alt="Burberry 蓝色秀场">](品牌视觉/0030-Burberry-蓝色秀场.jpg) | 品牌视觉 · 30 Burberry 蓝色秀场 | 品牌手册、秀场摄影、城市线描 | 让蓝色跑道过渡到深蓝底图，用白线勾勒城市天际线。 | [SOOdesign · 小红书](https://www.xiaohongshu.com/discovery/item/68b172a0000000001d00fd97) |
+| [<img src="品牌视觉/0031-Burberry-品牌空间.jpg" width="140" alt="Burberry 品牌空间">](品牌视觉/0031-Burberry-品牌空间.jpg) | 品牌视觉 · 31 Burberry 品牌空间 | 品牌手册、建筑摄影、远近对照 | 先用小幅航拍交代全貌，再用通栏照片展示阶梯结构。 | [SOOdesign · 小红书](https://www.xiaohongshu.com/discovery/item/68b172a0000000001d00fd97) |
+| [<img src="品牌视觉/0032-Burberry-会员宣传页.jpg" width="140" alt="Burberry 会员宣传页">](品牌视觉/0032-Burberry-会员宣传页.jpg) | 品牌视觉 · 32 Burberry 会员宣传页 | 品牌手册、宣传页、荧光黄 | 用亮黄色标题和小图标分隔黑底上的六项权益。 | [SOOdesign · 小红书](https://www.xiaohongshu.com/discovery/item/68b172a0000000001d00fd97) |
 
 ## 怎么找参考
 
