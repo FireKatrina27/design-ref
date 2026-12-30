@@ -17,11 +17,12 @@
 - [PPT版式](PPT版式/) · 30 张，现代家居 6 张、GUCCI 品牌调研 5 张、夹纸式画册 5 张、B229作品集 7 张、LOEWE家居香 7 张
 - [时尚专题排版](时尚专题排版/) · 6 张，Rick Owens 暗黑先锋三十年
 - [信笺与邀请函](信笺与邀请函/) · 4 张，ladyb.creative 4 张
-- [平面海报](平面海报/) · 64 张，拼贴排版 14 张、开心果甜品 9 张、瑞士风 4 张、排版的秩序 10 张、酒红色 10 张、平面构成 5 张、冬日叙事 12 张
+- [平面海报](平面海报/) · 76 张，拼贴排版 14 张、开心果甜品 9 张、瑞士风 4 张、排版的秩序 10 张、酒红色 10 张、平面构成 5 张、冬日叙事 12 张、静态视觉叙事 4 张、灵感拼贴 6 张、咩 2 张
 - [设计风格参考](设计风格参考/) · 4 张，风格对照 4 张
 - [作品集排版](作品集排版/) · 20 张，黑胶唱片 20 张
 - [静物插画](静物插画/) · 12 张，颗粒渐变 12 张
 - [菜单设计](菜单设计/) · 6 张，Bar.San 6 张
+- [书籍设计](书籍设计/) · 9 张，David Pearson 9 张
 
 ## 图片索引
 
@@ -316,6 +317,27 @@
 | [<img src="平面海报/0062-冬日信件.jpg" width="140" alt="冬日信件">](平面海报/0062-冬日信件.jpg) | 平面海报 · 62 冬日信件 | 冬日叙事、信笺、酒红色 | 将深红照片斜放在浅色信纸和信封之间。 | [Yannnngzi · 小红书](https://www.xiaohongshu.com/discovery/item/6b3385c2000000000202ef51) |
 | [<img src="平面海报/0063-影院红框.jpg" width="140" alt="影院红框">](平面海报/0063-影院红框.jpg) | 平面海报 · 63 影院红框 | 冬日叙事、框中框、粗体标题 | 用红框圈出观众背影，底部加宽容纳两行标题。 | [Yannnngzi · 小红书](https://www.xiaohongshu.com/discovery/item/6b3385c2000000000202ef51) |
 | [<img src="平面海报/0064-星星相纸.jpg" width="140" alt="星星相纸">](平面海报/0064-星星相纸.jpg) | 平面海报 · 64 星星相纸 | 冬日叙事、黑白摄影、动感模糊 | 用深红织物衬白色相纸，上下点缀小星星。 | [Yannnngzi · 小红书](https://www.xiaohongshu.com/discovery/item/6b3385c2000000000202ef51) |
+| [<img src="平面海报/0065-星点与荒野.jpg" width="140" alt="星点与荒野">](平面海报/0065-星点与荒野.jpg) | 平面海报 · 65 星点与荒野 | 静态视觉叙事、黑白摄影、等宽分栏 | 让星点图、密集文字和荒野照片共用左右边界，自上而下形成三段阅读顺序。 | [koala · 小红书](https://www.xiaohongshu.com/discovery/item/6ae059ba000000000901e128) |
+| [<img src="平面海报/0066-地平线与弧形文字.jpg" width="140" alt="地平线与弧形文字">](平面海报/0066-地平线与弧形文字.jpg) | 平面海报 · 66 地平线与弧形文字 | 静态视觉叙事、大留白、曲线排版 | 用右侧窄幅风景定出地平线，让弯曲的文字从页底伸向左侧小图。 | [koala · 小红书](https://www.xiaohongshu.com/discovery/item/6ae059ba000000000901e128) |
+| [<img src="平面海报/0067-室内旧照.jpg" width="140" alt="室内旧照">](平面海报/0067-室内旧照.jpg) | 平面海报 · 67 室内旧照 | 静态视觉叙事、局部放大、非对称排版 | 把小图放在主图右下方，以两种尺寸引导视线回看人物细节。 | [koala · 小红书](https://www.xiaohongshu.com/discovery/item/6ae059ba000000000901e128) |
+| [<img src="平面海报/0068-人群弧线.jpg" width="140" alt="人群弧线">](平面海报/0068-人群弧线.jpg) | 平面海报 · 68 人群弧线 | 静态视觉叙事、人物抠图、负空间 | 用近大远小的人物围出弧形空地，把短句留在右上角。 | [koala · 小红书](https://www.xiaohongshu.com/discovery/item/6ae059ba000000000901e128) |
+| [<img src="平面海报/0069-红色文字带.jpg" width="140" alt="红色文字带">](平面海报/0069-红色文字带.jpg) | 平面海报 · 69 红色文字带 | 灵感拼贴、剪报、信息标注 | 用红色字条交叉遮盖中央人像，四周分散排列注释。 | [dasseinzumtode. · 小红书](https://www.xiaohongshu.com/discovery/item/6b12cce7000000000b0069a5) |
+| [<img src="平面海报/0070-灰阶人物与心形.jpg" width="140" alt="灰阶人物与心形">](平面海报/0070-灰阶人物与心形.jpg) | 平面海报 · 70 灰阶人物与心形 | 灵感拼贴、青色标记、人物抠图 | 让黑白人物沿底边站成一排，青色短条连接人物与说明。 | [dasseinzumtode. · 小红书](https://www.xiaohongshu.com/discovery/item/6b12cce7000000000b0069a5) |
+| [<img src="平面海报/0071-绿色促销路线.jpg" width="140" alt="绿色促销路线">](平面海报/0071-绿色促销路线.jpg) | 平面海报 · 71 绿色促销路线 | 灵感拼贴、虚线引导、数字层级 | 用弯曲虚线串联商品和货车，放大关键折扣数字。 | [dasseinzumtode. · 小红书](https://www.xiaohongshu.com/discovery/item/6b12cce7000000000b0069a5) |
+| [<img src="平面海报/0072-紫色人群.jpg" width="140" alt="紫色人群">](平面海报/0072-紫色人群.jpg) | 平面海报 · 72 紫色人群 | 灵感拼贴、黑白摄影、半透明文本框 | 在黑白照片上叠加紫色说明框，错开框的位置以露出人物面部。 | [dasseinzumtode. · 小红书](https://www.xiaohongshu.com/discovery/item/6b12cce7000000000b0069a5) |
+| [<img src="平面海报/0073-红黑舞台.jpg" width="140" alt="红黑舞台">](平面海报/0073-红黑舞台.jpg) | 平面海报 · 73 红黑舞台 | 灵感拼贴、透视构图、红黑配色 | 用中央建筑透视线引向画面深处，两侧用红色人物剪影收边。 | [dasseinzumtode. · 小红书](https://www.xiaohongshu.com/discovery/item/6b12cce7000000000b0069a5) |
+| [<img src="平面海报/0074-蓝色四格.jpg" width="140" alt="蓝色四格">](平面海报/0074-蓝色四格.jpg) | 平面海报 · 74 蓝色四格 | 灵感拼贴、分镜排版、渐变背景 | 让四组人物共用两条水平基线，用彩色小图标区分情境。 | [dasseinzumtode. · 小红书](https://www.xiaohongshu.com/discovery/item/6b12cce7000000000b0069a5) |
+| [<img src="平面海报/0075-跃起的羔羊.jpg" width="140" alt="跃起的羔羊">](平面海报/0075-跃起的羔羊.jpg) | 平面海报 · 75 跃起的羔羊 | 咩、网格排版、横向拉伸 | 将后腿的轮廓向左拉成横条，保留头部和前蹄的清晰边缘。 | [氧化还原工作室typowow · 小红书](https://www.xiaohongshu.com/discovery/item/6b33a23a000000000e0030bc) |
+| [<img src="平面海报/0076-绵羊剖分网格.jpg" width="140" alt="绵羊剖分网格">](平面海报/0076-绵羊剖分网格.jpg) | 平面海报 · 76 绵羊剖分网格 | 咩、实验排版、纵向拉伸 | 把躯干切成竖向色带，让头和脚伸出网格，细字贴着格线排列。 | [氧化还原工作室typowow · 小红书](https://www.xiaohongshu.com/discovery/item/6b33a23a000000000e0030bc) |
+| [<img src="书籍设计/0001-文字飞鸟.jpg" width="140" alt="文字飞鸟">](书籍设计/0001-文字飞鸟.jpg) | 书籍设计 · 01 文字飞鸟 | David Pearson、文字造型、青色点缀 | 沿翅膀弧度弯折正文，用黑色和青色短笔触勾出羽尖。 | [hejo · 小红书](https://www.xiaohongshu.com/discovery/item/65c34f260000000011003fb2) |
+| [<img src="书籍设计/0002-放射书名.jpg" width="140" alt="放射书名">](书籍设计/0002-放射书名.jpg) | 书籍设计 · 02 放射书名 | David Pearson、放射构图、负空间 | 让手写文字沿圆周向外伸展，用不同的行长形成不规则外缘。 | [hejo · 小红书](https://www.xiaohongshu.com/discovery/item/65c34f260000000011003fb2) |
+| [<img src="书籍设计/0003-王尔德花体封面.jpg" width="140" alt="王尔德花体封面">](书籍设计/0003-王尔德花体封面.jpg) | 书籍设计 · 03 王尔德花体封面 | David Pearson、装饰字、藤蔓线条 | 用卷曲细线串起错落的粗体字母，在字腔内点入青色。 | [hejo · 小红书](https://www.xiaohongshu.com/discovery/item/65c34f260000000011003fb2) |
+| [<img src="书籍设计/0004-黑底流线.jpg" width="140" alt="黑底流线">](书籍设计/0004-黑底流线.jpg) | 书籍设计 · 04 黑底流线 | David Pearson、曲线纹样、黑青配色 | 在密集波纹间留出数块黑色空隙，分别容纳书名与年代。 | [hejo · 小红书](https://www.xiaohongshu.com/discovery/item/65c34f260000000011003fb2) |
+| [<img src="书籍设计/0005-卷曲饰线.jpg" width="140" alt="卷曲饰线">](书籍设计/0005-卷曲饰线.jpg) | 书籍设计 · 05 卷曲饰线 | David Pearson、对称构图、手写体 | 让青色卷线从中央文字上下伸出，形成对称的装饰边界。 | [hejo · 小红书](https://www.xiaohongshu.com/discovery/item/65c34f260000000011003fb2) |
+| [<img src="书籍设计/0006-斜线与书名.jpg" width="140" alt="斜线与书名">](书籍设计/0006-斜线与书名.jpg) | 书籍设计 · 06 斜线与书名 | David Pearson、极简留白、斜线构成 | 用两条细线贯穿封面，把书名收在上方三角区域。 | [hejo · 小红书](https://www.xiaohongshu.com/discovery/item/65c34f260000000011003fb2) |
+| [<img src="书籍设计/0007-斯多葛长标题.jpg" width="140" alt="斯多葛长标题">](书籍设计/0007-斯多葛长标题.jpg) | 书籍设计 · 07 斯多葛长标题 | David Pearson、左对齐、字色分层 | 用灰黑青三色区分丛书、主题和长句，所有行对齐同一左边界。 | [hejo · 小红书](https://www.xiaohongshu.com/discovery/item/65c34f260000000011003fb2) |
+| [<img src="书籍设计/0008-尼采装饰字.jpg" width="140" alt="尼采装饰字">](书籍设计/0008-尼采装饰字.jpg) | 书籍设计 · 08 尼采装饰字 | David Pearson、超大标题、装饰字 | 将三个单词分行居中，用白色卷草纹围住青色字形。 | [hejo · 小红书](https://www.xiaohongshu.com/discovery/item/65c34f260000000011003fb2) |
+| [<img src="书籍设计/0009-文字中的标题.jpg" width="140" alt="文字中的标题">](书籍设计/0009-文字中的标题.jpg) | 书籍设计 · 09 文字中的标题 | David Pearson、微缩文字、字重对比 | 以密排小字为底，通过局部加深排出远看可读的大标题。 | [hejo · 小红书](https://www.xiaohongshu.com/discovery/item/65c34f260000000011003fb2) |
 
 ## 怎么找参考
 
