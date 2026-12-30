@@ -13,6 +13,7 @@
 - [照片转插画](照片转插画/) · 6 张，瞌睡莲
 - [旅行手帐贴纸](旅行手帐贴纸/) · 5 张，carolinaaafy
 - [极简图形提炼](极简图形提炼/) · 13 张，HIKARIHO
+- [PPT版式](PPT版式/) · 11 张，现代家居 6 张、GUCCI 品牌调研 5 张
 
 ## 图片索引
 
@@ -103,6 +104,17 @@
 | [<img src="极简图形提炼/0011-窗前观景.jpg" width="140" alt="窗前观景">](极简图形提炼/0011-窗前观景.jpg) | 极简图形提炼 · 11 窗前观景 | 照片转绘、框景、剪影 | 用深色矩形框住层叠绿景，前景仅留两个人影。 | [HIKARIHO · 小红书](https://www.xiaohongshu.com/discovery/item/6a743ecd0000000022010950) |
 | [<img src="极简图形提炼/0012-长椅小憩.jpg" width="140" alt="长椅小憩">](极简图形提炼/0012-长椅小憩.jpg) | 极简图形提炼 · 12 长椅小憩 | 照片转绘、线性构图、几何色块 | 用折起的浅蓝三角形表现膝盖，长椅只留细线。 | [HIKARIHO · 小红书](https://www.xiaohongshu.com/discovery/item/6a743ecd0000000022010950) |
 | [<img src="极简图形提炼/0013-水边芦苇.jpg" width="140" alt="水边芦苇">](极简图形提炼/0013-水边芦苇.jpg) | 极简图形提炼 · 13 水边芦苇 | 照片转绘、弧线、大留白 | 用尖长叶片与蓝色横弧形成方向对比。 | [HIKARIHO · 小红书](https://www.xiaohongshu.com/discovery/item/6a743ecd0000000022010950) |
+| [<img src="PPT版式/0001-家居开场总览.jpg" width="140" alt="家居开场总览">](PPT版式/0001-家居开场总览.jpg) | PPT版式 · 01 家居开场总览 | 现代家居、系列总览、红黑配色、大标题 | 用黑、红、蓝切换章节，保持粗体标题和家具局部的组合。 | [DailyPPT · 小红书](https://www.xiaohongshu.com/discovery/item/693a31f0000000001e038f57) |
+| [<img src="PPT版式/0002-家居收尾总览.jpg" width="140" alt="家居收尾总览">](PPT版式/0002-家居收尾总览.jpg) | PPT版式 · 02 家居收尾总览 | 现代家居、系列总览、物件抠图、非对称排版 | 让弧形灯在愿景页和致谢页重复出现，串联前后内容。 | [DailyPPT · 小红书](https://www.xiaohongshu.com/discovery/item/693a31f0000000001e038f57) |
+| [<img src="PPT版式/0003-家居工作室封面.jpg" width="140" alt="家居工作室封面">](PPT版式/0003-家居工作室封面.jpg) | PPT版式 · 03 家居工作室封面 | 现代家居、封面、红黑配色、超大标题 | 把标题分三行贴左排列，右侧仅露出沙发扶手和铆钉细节。 | [DailyPPT · 小红书](https://www.xiaohongshu.com/discovery/item/693a31f0000000001e038f57) |
+| [<img src="PPT版式/0004-家居蓝底目录.jpg" width="140" alt="家居蓝底目录">](PPT版式/0004-家居蓝底目录.jpg) | PPT版式 · 04 家居蓝底目录 | 现代家居、目录、蓝橙撞色、双栏 | 用橙色沙发占据左下角，右侧蓝色留白容纳纵向目录。 | [DailyPPT · 小红书](https://www.xiaohongshu.com/discovery/item/693a31f0000000001e038f57) |
+| [<img src="PPT版式/0005-室内案例展示.jpg" width="140" alt="室内案例展示">](PPT版式/0005-室内案例展示.jpg) | PPT版式 · 05 室内案例展示 | 现代家居、案例展示、照片网格、竖排标题 | 将左侧四张室内照片拼成无缝网格，右侧黑底留给旋转标题。 | [DailyPPT · 小红书](https://www.xiaohongshu.com/discovery/item/693a31f0000000001e038f57) |
+| [<img src="PPT版式/0006-家居致谢页.jpg" width="140" alt="家居致谢页">](PPT版式/0006-家居致谢页.jpg) | PPT版式 · 06 家居致谢页 | 现代家居、致谢页、物件抠图、红黑配色 | 用落地灯弧线框住左下角致谢语，右侧以黑沙发平衡画面。 | [DailyPPT · 小红书](https://www.xiaohongshu.com/discovery/item/693a31f0000000001e038f57) |
+| [<img src="PPT版式/0007-GUCCI花园封面.jpg" width="140" alt="GUCCI花园封面">](PPT版式/0007-GUCCI花园封面.jpg) | PPT版式 · 07 GUCCI花园封面 | GUCCI、品牌调研、封面、衬线体、黑白摄影 | 在深色叶片上放宽白色字标的字距，内页交替使用彩照与黑白照。 | [PPT摸鱼攻略社 · 小红书](https://www.xiaohongshu.com/discovery/item/693a084d0000000019024619) |
+| [<img src="PPT版式/0008-GUCCI色彩应用.jpg" width="140" alt="GUCCI色彩应用">](PPT版式/0008-GUCCI色彩应用.jpg) | PPT版式 · 08 GUCCI色彩应用 | GUCCI、品牌调研、配色分析、色卡、圆形裁切 | 从服饰照片提取绿金红三色，在图下按相同间距排列色块。 | [PPT摸鱼攻略社 · 小红书](https://www.xiaohongshu.com/discovery/item/693a084d0000000019024619) |
+| [<img src="PPT版式/0009-GUCCI设计概念.jpg" width="140" alt="GUCCI设计概念">](PPT版式/0009-GUCCI设计概念.jpg) | PPT版式 · 09 GUCCI设计概念 | GUCCI、品牌调研、双图对照、红绿条纹、字母蒙版 | 用竖向织带分隔黑白和彩色人像，把章节名称放在织带中央。 | [PPT摸鱼攻略社 · 小红书](https://www.xiaohongshu.com/discovery/item/693a084d0000000019024619) |
+| [<img src="PPT版式/0010-GUCCI市场分析.jpg" width="140" alt="GUCCI市场分析">](PPT版式/0010-GUCCI市场分析.jpg) | PPT版式 · 10 GUCCI市场分析 | GUCCI、品牌调研、市场分析、红绿配色、产品陈列 | 将人物照片和红色说明栏并排，下方系列展示用三幅等宽竖图。 | [PPT摸鱼攻略社 · 小红书](https://www.xiaohongshu.com/discovery/item/693a084d0000000019024619) |
+| [<img src="PPT版式/0011-GUCCI设计阐释.jpg" width="140" alt="GUCCI设计阐释">](PPT版式/0011-GUCCI设计阐释.jpg) | PPT版式 · 11 GUCCI设计阐释 | GUCCI、品牌调研、章节编号、大留白、对比卡片 | 将编号放入左侧窄栏，右侧草地照片的暗部用来排白色标题。 | [PPT摸鱼攻略社 · 小红书](https://www.xiaohongshu.com/discovery/item/693a084d0000000019024619) |
 
 ## 怎么找参考
 
