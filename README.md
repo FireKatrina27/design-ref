@@ -4,12 +4,12 @@
 
 ## 分类导航
 
-- [标签文件夹版式](标签文件夹版式/) · 10 张，含合集封面与 9 个案例
+- [标签文件夹版式](标签文件夹版式/) · 17 张，含合集封面与 9 个案例、活页文件夹 7 张
 - [年度总结拼贴](年度总结拼贴/) · 14 张，敘光LM
 - [页眉页脚](页眉页脚/) · 16 张，阿冲设计便签（含 2 张宣传页）
 - [法式复古排版](法式复古排版/) · 5 张，头上有犄角哦
 - [半透明叠纸版式](半透明叠纸版式/) · 8 张，寂见视觉设计
-- [品牌视觉](品牌视觉/) · 39 张，Blue Labo 8 张、STAR CHU 品牌手册 6 张、四时之序 6 张、Burberry 12 张（含 1 张会员宣传页）、甜点教学 7 张
+- [品牌视觉](品牌视觉/) · 46 张，Blue Labo 8 张、STAR CHU 品牌手册 6 张、四时之序 6 张、Burberry 12 张（含 1 张会员宣传页）、甜点教学 7 张、复古印刷品 7 张
 - [包装设计](包装设计/) · 13 张，Mu Form 香薰
 - [照片转插画](照片转插画/) · 6 张，瞌睡莲
 - [旅行手帐贴纸](旅行手帐贴纸/) · 5 张，carolinaaafy
@@ -17,10 +17,11 @@
 - [PPT版式](PPT版式/) · 30 张，现代家居 6 张、GUCCI 品牌调研 5 张、夹纸式画册 5 张、B229作品集 7 张、LOEWE家居香 7 张
 - [时尚专题排版](时尚专题排版/) · 6 张，Rick Owens 暗黑先锋三十年
 - [信笺与邀请函](信笺与邀请函/) · 4 张，ladyb.creative 4 张
-- [平面海报](平面海报/) · 37 张，拼贴排版 14 张、开心果甜品 9 张、瑞士风 4 张、排版的秩序 10 张
+- [平面海报](平面海报/) · 64 张，拼贴排版 14 张、开心果甜品 9 张、瑞士风 4 张、排版的秩序 10 张、酒红色 10 张、平面构成 5 张、冬日叙事 12 张
 - [设计风格参考](设计风格参考/) · 4 张，风格对照 4 张
 - [作品集排版](作品集排版/) · 20 张，黑胶唱片 20 张
 - [静物插画](静物插画/) · 12 张，颗粒渐变 12 张
+- [菜单设计](菜单设计/) · 6 张，Bar.San 6 张
 
 ## 图片索引
 
@@ -268,6 +269,53 @@
 | [<img src="静物插画/0010-草莓夹层.jpg" width="140" alt="草莓夹层">](静物插画/0010-草莓夹层.jpg) | 静物插画 · 10 草莓夹层 | 颗粒渐变、三角构图、几何切面 | 让红色果片在两层黄色糕体间重复出现。 | [悦嬷嬷 · 小红书](https://www.xiaohongshu.com/discovery/item/6b1e401d00000000150241ad) |
 | [<img src="静物插画/0011-紫葡萄球.jpg" width="140" alt="紫葡萄球">](静物插画/0011-紫葡萄球.jpg) | 静物插画 · 11 紫葡萄球 | 颗粒渐变、同色系、柔焦 | 将葡萄边缘虚化，保留外层球体的清晰轮廓。 | [悦嬷嬷 · 小红书](https://www.xiaohongshu.com/discovery/item/6b1e401d00000000150241ad) |
 | [<img src="静物插画/0012-樱桃高脚杯.jpg" width="140" alt="樱桃高脚杯">](静物插画/0012-樱桃高脚杯.jpg) | 静物插画 · 12 樱桃高脚杯 | 颗粒渐变、对称构图、透明材质 | 用深色斜边勾勒杯身，让弯曲果梗伸出杯口。 | [悦嬷嬷 · 小红书](https://www.xiaohongshu.com/discovery/item/6b1e401d00000000150241ad) |
+| [<img src="平面海报/0038-节日九宫格.jpg" width="140" alt="节日九宫格">](平面海报/0038-节日九宫格.jpg) | 平面海报 · 38 节日九宫格 | 酒红色、系列总览、红白配色 | 上两行以浅底为主，底行用深红色压住画面。 | [见序 SEE ORDO · 小红书](https://www.xiaohongshu.com/discovery/item/6af2e935000000002a00c1cc) |
+| [<img src="平面海报/0039-礼物小屋.jpg" width="140" alt="礼物小屋">](平面海报/0039-礼物小屋.jpg) | 平面海报 · 39 礼物小屋 | 酒红色、剪影、图标网格 | 用屋顶轮廓包住礼物图标，将手袋放在中轴。 | [见序 SEE ORDO · 小红书](https://www.xiaohongshu.com/discovery/item/6af2e935000000002a00c1cc) |
+| [<img src="平面海报/0040-礼物照片条.jpg" width="140" alt="礼物照片条">](平面海报/0040-礼物照片条.jpg) | 平面海报 · 40 礼物照片条 | 酒红色、细线蝴蝶结、花体字 | 三幅近景横向排开，用红色线结衔接下方小字。 | [见序 SEE ORDO · 小红书](https://www.xiaohongshu.com/discovery/item/6af2e935000000002a00c1cc) |
+| [<img src="平面海报/0041-日历礼卡.jpg" width="140" alt="日历礼卡">](平面海报/0041-日历礼卡.jpg) | 平面海报 · 41 日历礼卡 | 酒红色、日历网格、斜向构图 | 只填红一个日期格，将祝福语写在格内。 | [见序 SEE ORDO · 小红书](https://www.xiaohongshu.com/discovery/item/6af2e935000000002a00c1cc) |
+| [<img src="平面海报/0042-礼盒清单.jpg" width="140" alt="礼盒清单">](平面海报/0042-礼盒清单.jpg) | 平面海报 · 42 礼盒清单 | 酒红色、物件抠图、线描 | 用手绘礼盒轮廓收拢大小不同的单品。 | [见序 SEE ORDO · 小红书](https://www.xiaohongshu.com/discovery/item/6af2e935000000002a00c1cc) |
+| [<img src="平面海报/0043-年末来信.jpg" width="140" alt="年末来信">](平面海报/0043-年末来信.jpg) | 平面海报 · 43 年末来信 | 酒红色、信笺、丝带 | 让两条斜向文字带从信封上下露出。 | [见序 SEE ORDO · 小红书](https://www.xiaohongshu.com/discovery/item/6af2e935000000002a00c1cc) |
+| [<img src="平面海报/0044-礼物活页.jpg" width="140" alt="礼物活页">](平面海报/0044-礼物活页.jpg) | 平面海报 · 44 礼物活页 | 酒红色、活页夹、商品标注 | 沿左侧排列装订环，把价格紧贴对应单品。 | [见序 SEE ORDO · 小红书](https://www.xiaohongshu.com/discovery/item/6af2e935000000002a00c1cc) |
+| [<img src="平面海报/0045-快照礼物树.jpg" width="140" alt="快照礼物树">](平面海报/0045-快照礼物树.jpg) | 平面海报 · 45 快照礼物树 | 酒红色、拍立得、三角构图 | 从一张到四张逐层加宽，每张照片顶部系红结。 | [见序 SEE ORDO · 小红书](https://www.xiaohongshu.com/discovery/item/6af2e935000000002a00c1cc) |
+| [<img src="平面海报/0046-酒杯祝福树.jpg" width="140" alt="酒杯祝福树">](平面海报/0046-酒杯祝福树.jpg) | 平面海报 · 46 酒杯祝福树 | 酒红色、异形文字框、剪影 | 把祝福语放进不同杯型，用倾角变化打破对称。 | [见序 SEE ORDO · 小红书](https://www.xiaohongshu.com/discovery/item/6af2e935000000002a00c1cc) |
+| [<img src="平面海报/0047-红果叠卡.jpg" width="140" alt="红果叠卡">](平面海报/0047-红果叠卡.jpg) | 平面海报 · 47 红果叠卡 | 酒红色、静物摄影、纸张叠放 | 将红果照片斜压在信息卡上，保留上下两处文字。 | [见序 SEE ORDO · 小红书](https://www.xiaohongshu.com/discovery/item/6af2e935000000002a00c1cc) |
+| [<img src="平面海报/0048-绿色有机形.jpg" width="140" alt="绿色有机形">](平面海报/0048-绿色有机形.jpg) | 平面海报 · 48 绿色有机形 | 平面构成、正负形、黑白对比 | 用黑色块衬出白色花瓣状轮廓，与上方浅色构图对照。 | [阿玉 · 小红书](https://www.xiaohongshu.com/discovery/item/698b297d0000000028022898) |
+| [<img src="平面海报/0049-蓝色分格.jpg" width="140" alt="蓝色分格">](平面海报/0049-蓝色分格.jpg) | 平面海报 · 49 蓝色分格 | 平面构成、细线网格、拼贴 | 用竖向蓝色块突出一个单元，周围保留细线图形。 | [阿玉 · 小红书](https://www.xiaohongshu.com/discovery/item/698b297d0000000028022898) |
+| [<img src="平面海报/0050-蓝黄窗口.jpg" width="140" alt="蓝黄窗口">](平面海报/0050-蓝黄窗口.jpg) | 平面海报 · 50 蓝黄窗口 | 平面构成、几何色块、框中框 | 在大蓝底上嵌套浅色矩形，以黄色标记交叠处。 | [阿玉 · 小红书](https://www.xiaohongshu.com/discovery/item/698b297d0000000028022898) |
+| [<img src="平面海报/0051-浅绿六联.jpg" width="140" alt="浅绿六联">](平面海报/0051-浅绿六联.jpg) | 平面海报 · 51 浅绿六联 | 平面构成、低饱和、大留白 | 六张窄幅构图共用外边距，交替安排线条和淡色块。 | [阿玉 · 小红书](https://www.xiaohongshu.com/discovery/item/698b297d0000000028022898) |
+| [<img src="平面海报/0052-绿色坐标.jpg" width="140" alt="绿色坐标">](平面海报/0052-绿色坐标.jpg) | 平面海报 · 52 绿色坐标 | 平面构成、圆形、线面结合 | 上排并置满版色块与轮廓图，下排让弧线串联散点。 | [阿玉 · 小红书](https://www.xiaohongshu.com/discovery/item/698b297d0000000028022898) |
+| [<img src="菜单设计/0001-小食标注.jpg" width="140" alt="小食标注">](菜单设计/0001-小食标注.jpg) | 菜单设计 · 01 小食标注 | Bar.San、引线标注、俯拍 | 将餐盘偏左放置，右侧沿盘缘分布短注释。 | [NAHS · 小红书](https://www.xiaohongshu.com/discovery/item/67d966e3000000001d0388e1) |
+| [<img src="菜单设计/0002-炸物与餐巾.jpg" width="140" alt="炸物与餐巾">](菜单设计/0002-炸物与餐巾.jpg) | 菜单设计 · 02 炸物与餐巾 | Bar.San、斜向构图、信息框 | 左上放菜单文字，右下用斜放餐巾平衡分量。 | [NAHS · 小红书](https://www.xiaohongshu.com/discovery/item/67d966e3000000001d0388e1) |
+| [<img src="菜单设计/0003-水果与茶.jpg" width="140" alt="水果与茶">](菜单设计/0003-水果与茶.jpg) | 菜单设计 · 03 水果与茶 | Bar.San、透明餐具、暖灰底 | 用长盘串起水果色块，小杯填补右上角。 | [NAHS · 小红书](https://www.xiaohongshu.com/discovery/item/67d966e3000000001d0388e1) |
+| [<img src="菜单设计/0004-花盘煎蛋.jpg" width="140" alt="花盘煎蛋">](菜单设计/0004-花盘煎蛋.jpg) | 菜单设计 · 04 花盘煎蛋 | Bar.San、引线标注、留白 | 从配菜向上引出细线，价格说明独立放在右下。 | [NAHS · 小红书](https://www.xiaohongshu.com/discovery/item/67d966e3000000001d0388e1) |
+| [<img src="菜单设计/0005-深酱白盘.jpg" width="140" alt="深酱白盘">](菜单设计/0005-深酱白盘.jpg) | 菜单设计 · 05 深酱白盘 | Bar.San、俯拍、米灰色 | 以大白盘衬托深色酱汁，文字框贴近左下盘缘。 | [NAHS · 小红书](https://www.xiaohongshu.com/discovery/item/67d966e3000000001d0388e1) |
+| [<img src="菜单设计/0006-酥皮小食.jpg" width="140" alt="酥皮小食">](菜单设计/0006-酥皮小食.jpg) | 菜单设计 · 06 酥皮小食 | Bar.San、近景、细线框 | 将说明移到右上方，避开食物颗粒丰富的前景。 | [NAHS · 小红书](https://www.xiaohongshu.com/discovery/item/67d966e3000000001d0388e1) |
+| [<img src="品牌视觉/0040-复古纸品总览.jpg" width="140" alt="复古纸品总览">](品牌视觉/0040-复古纸品总览.jpg) | 品牌视觉 · 40 复古纸品总览 | 复古印刷品、票据拼贴、印章 | 将不同规格纸品集中排列，浅色邮戳留在边缘。 | [Hershershe · 小红书](https://www.xiaohongshu.com/discovery/item/6b17b20f000000001203efb7) |
+| [<img src="品牌视觉/0041-黑白票据.jpg" width="140" alt="黑白票据">](品牌视觉/0041-黑白票据.jpg) | 品牌视觉 · 41 黑白票据 | 复古印刷品、分栏、编号 | 把重复图章排成窄条，与宽幅表单并列。 | [Hershershe · 小红书](https://www.xiaohongshu.com/discovery/item/6b17b20f000000001203efb7) |
+| [<img src="品牌视觉/0042-蓝色单据.jpg" width="140" alt="蓝色单据">](品牌视觉/0042-蓝色单据.jpg) | 品牌视觉 · 42 蓝色单据 | 复古印刷品、纸张叠放、表格 | 用三层错位纸张露出各自标题和表格。 | [Hershershe · 小红书](https://www.xiaohongshu.com/discovery/item/6b17b20f000000001203efb7) |
+| [<img src="品牌视觉/0043-橄榄绿卡片.jpg" width="140" alt="橄榄绿卡片">](品牌视觉/0043-橄榄绿卡片.jpg) | 品牌视觉 · 43 橄榄绿卡片 | 复古印刷品、复古配色、信封 | 以芥末黄信封压住浅色纸片，呼应上方绿卡。 | [Hershershe · 小红书](https://www.xiaohongshu.com/discovery/item/6b17b20f000000001203efb7) |
+| [<img src="品牌视觉/0044-木马折页.jpg" width="140" alt="木马折页">](品牌视觉/0044-木马折页.jpg) | 品牌视觉 · 44 木马折页 | 复古印刷品、折痕、复古插画 | 让木马跨越横向折痕，上下分别安排标题与说明。 | [Hershershe · 小红书](https://www.xiaohongshu.com/discovery/item/6b17b20f000000001203efb7) |
+| [<img src="品牌视觉/0045-木马与票根.jpg" width="140" alt="木马与票根">](品牌视觉/0045-木马与票根.jpg) | 品牌视觉 · 45 木马与票根 | 复古印刷品、票据拼贴、斜向构图 | 将票根散放在折页两端，露出中央插画。 | [Hershershe · 小红书](https://www.xiaohongshu.com/discovery/item/6b17b20f000000001203efb7) |
+| [<img src="品牌视觉/0046-圆形印章.jpg" width="140" alt="圆形印章">](品牌视觉/0046-圆形印章.jpg) | 品牌视觉 · 46 圆形印章 | 复古印刷品、单色线描、大留白 | 三枚印章局部交叠，周围留出纸张纹理。 | [Hershershe · 小红书](https://www.xiaohongshu.com/discovery/item/6b17b20f000000001203efb7) |
+| [<img src="标签文件夹版式/0011-活页合集.jpg" width="140" alt="活页合集">](标签文件夹版式/0011-活页合集.jpg) | 标签文件夹版式 · 11 活页合集 | 活页文件夹、深色背景、系列总览 | 将六款活页分成上下两排，中间留给标题。 | [粥粥剪就完事（剪辑接🥚中 · 小红书](https://www.xiaohongshu.com/discovery/item/6b1d4bb400000000280201bc) |
+| [<img src="标签文件夹版式/0012-蓝色档案.jpg" width="140" alt="蓝色档案">](标签文件夹版式/0012-蓝色档案.jpg) | 标签文件夹版式 · 12 蓝色档案 | 活页文件夹、竖排标题、邮票齿边 | 让长条标题跨过蓝色封面，右侧叠加齿边肖像。 | [粥粥剪就完事（剪辑接🥚中 · 小红书](https://www.xiaohongshu.com/discovery/item/6b1d4bb400000000280201bc) |
+| [<img src="标签文件夹版式/0013-咖啡与信件.jpg" width="140" alt="咖啡与信件">](标签文件夹版式/0013-咖啡与信件.jpg) | 标签文件夹版式 · 13 咖啡与信件 | 活页文件夹、金属装订、静物拼贴 | 沿活页环分区，上方放照片下方放信件。 | [粥粥剪就完事（剪辑接🥚中 · 小红书](https://www.xiaohongshu.com/discovery/item/6b1d4bb400000000280201bc) |
+| [<img src="标签文件夹版式/0014-工作档案.jpg" width="140" alt="工作档案">](标签文件夹版式/0014-工作档案.jpg) | 标签文件夹版式 · 14 工作档案 | 活页文件夹、网格拼贴、红色点缀 | 用中间装订环分隔两页，红色单品贯穿上下。 | [粥粥剪就完事（剪辑接🥚中 · 小红书](https://www.xiaohongshu.com/discovery/item/6b1d4bb400000000280201bc) |
+| [<img src="标签文件夹版式/0015-粉色灵感板.jpg" width="140" alt="粉色灵感板">](标签文件夹版式/0015-粉色灵感板.jpg) | 标签文件夹版式 · 15 粉色灵感板 | 活页文件夹、细衬线体、花体字 | 用大写窄体标题和手写字上下夹住方形照片。 | [粥粥剪就完事（剪辑接🥚中 · 小红书](https://www.xiaohongshu.com/discovery/item/6b1d4bb400000000280201bc) |
+| [<img src="标签文件夹版式/0016-透明收纳页.jpg" width="140" alt="透明收纳页">](标签文件夹版式/0016-透明收纳页.jpg) | 标签文件夹版式 · 16 透明收纳页 | 活页文件夹、塑料质感、双格构图 | 在两个透明格中分别放标题卡和街拍照。 | [粥粥剪就完事（剪辑接🥚中 · 小红书](https://www.xiaohongshu.com/discovery/item/6b1d4bb400000000280201bc) |
+| [<img src="标签文件夹版式/0017-深色灵感板.jpg" width="140" alt="深色灵感板">](标签文件夹版式/0017-深色灵感板.jpg) | 标签文件夹版式 · 17 深色灵感板 | 活页文件夹、编号列表、图片拼贴 | 将小编号沿左侧排齐，让不同宽度的照片向右展开。 | [粥粥剪就完事（剪辑接🥚中 · 小红书](https://www.xiaohongshu.com/discovery/item/6b1d4bb400000000280201bc) |
+| [<img src="平面海报/0053-红椅与笔记.jpg" width="140" alt="红椅与笔记">](平面海报/0053-红椅与笔记.jpg) | 平面海报 · 53 红椅与笔记 | 冬日叙事、暖色拼贴、手写体 | 上方并列两幅暖色图，下方用打开的笔记本承接。 | [Yannnngzi · 小红书](https://www.xiaohongshu.com/discovery/item/6b3385c2000000000202ef51) |
+| [<img src="平面海报/0054-瓷砖空间.jpg" width="140" alt="瓷砖空间">](平面海报/0054-瓷砖空间.jpg) | 平面海报 · 54 瓷砖空间 | 冬日叙事、竖排文字、材质对比 | 以浅色纹理条遮住照片右侧，竖放窄幅说明。 | [Yannnngzi · 小红书](https://www.xiaohongshu.com/discovery/item/6b3385c2000000000202ef51) |
+| [<img src="平面海报/0055-酒红双卡.jpg" width="140" alt="酒红双卡">](平面海报/0055-酒红双卡.jpg) | 平面海报 · 55 酒红双卡 | 冬日叙事、场景叠印、酒红色 | 将两张横卡悬在室内照片中央，露出一条背景缝隙。 | [Yannnngzi · 小红书](https://www.xiaohongshu.com/discovery/item/6b3385c2000000000202ef51) |
+| [<img src="平面海报/0056-橄榄绿折页.jpg" width="140" alt="橄榄绿折页">](平面海报/0056-橄榄绿折页.jpg) | 平面海报 · 56 橄榄绿折页 | 冬日叙事、三栏排版、食物摄影 | 让三栏从浅色过渡到橄榄绿，右栏仅放字标和手写字。 | [Yannnngzi · 小红书](https://www.xiaohongshu.com/discovery/item/6b3385c2000000000202ef51) |
+| [<img src="平面海报/0057-餐桌双联.jpg" width="140" alt="餐桌双联">](平面海报/0057-餐桌双联.jpg) | 平面海报 · 57 餐桌双联 | 冬日叙事、照片拼接、棕色系 | 左侧保留完整桌景，右侧用手部特写搭配纯色说明。 | [Yannnngzi · 小红书](https://www.xiaohongshu.com/discovery/item/6b3385c2000000000202ef51) |
+| [<img src="平面海报/0058-柔光横幅.jpg" width="140" alt="柔光横幅">](平面海报/0058-柔光横幅.jpg) | 平面海报 · 58 柔光横幅 | 冬日叙事、编辑排版、大留白 | 将宽幅人物局部放在标题与右对齐正文之间。 | [Yannnngzi · 小红书](https://www.xiaohongshu.com/discovery/item/6b3385c2000000000202ef51) |
+| [<img src="平面海报/0059-室内作品卡.jpg" width="140" alt="室内作品卡">](平面海报/0059-室内作品卡.jpg) | 平面海报 · 59 室内作品卡 | 冬日叙事、场景叠印、暖色摄影 | 把竖向项目卡放在右侧，保留背景家具轮廓。 | [Yannnngzi · 小红书](https://www.xiaohongshu.com/discovery/item/6b3385c2000000000202ef51) |
+| [<img src="平面海报/0060-剧场报页.jpg" width="140" alt="剧场报页">](平面海报/0060-剧场报页.jpg) | 平面海报 · 60 剧场报页 | 冬日叙事、报刊网格、竖排标题 | 两边竖排粗体框住主图，下方用多栏小字收尾。 | [Yannnngzi · 小红书](https://www.xiaohongshu.com/discovery/item/6b3385c2000000000202ef51) |
+| [<img src="平面海报/0061-彩色影像目录.jpg" width="140" alt="彩色影像目录">](平面海报/0061-彩色影像目录.jpg) | 平面海报 · 61 彩色影像目录 | 冬日叙事、网格排版、单色套印 | 给各幅照片不同色调，用相同标题和说明位置统一目录。 | [Yannnngzi · 小红书](https://www.xiaohongshu.com/discovery/item/6b3385c2000000000202ef51) |
+| [<img src="平面海报/0062-冬日信件.jpg" width="140" alt="冬日信件">](平面海报/0062-冬日信件.jpg) | 平面海报 · 62 冬日信件 | 冬日叙事、信笺、酒红色 | 将深红照片斜放在浅色信纸和信封之间。 | [Yannnngzi · 小红书](https://www.xiaohongshu.com/discovery/item/6b3385c2000000000202ef51) |
+| [<img src="平面海报/0063-影院红框.jpg" width="140" alt="影院红框">](平面海报/0063-影院红框.jpg) | 平面海报 · 63 影院红框 | 冬日叙事、框中框、粗体标题 | 用红框圈出观众背影，底部加宽容纳两行标题。 | [Yannnngzi · 小红书](https://www.xiaohongshu.com/discovery/item/6b3385c2000000000202ef51) |
+| [<img src="平面海报/0064-星星相纸.jpg" width="140" alt="星星相纸">](平面海报/0064-星星相纸.jpg) | 平面海报 · 64 星星相纸 | 冬日叙事、黑白摄影、动感模糊 | 用深红织物衬白色相纸，上下点缀小星星。 | [Yannnngzi · 小红书](https://www.xiaohongshu.com/discovery/item/6b3385c2000000000202ef51) |
 
 ## 怎么找参考
 
