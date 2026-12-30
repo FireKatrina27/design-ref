@@ -14,12 +14,13 @@
 - [照片转插画](照片转插画/) · 6 张，瞌睡莲
 - [旅行手帐贴纸](旅行手帐贴纸/) · 5 张，carolinaaafy
 - [极简图形提炼](极简图形提炼/) · 13 张，HIKARIHO
-- [PPT版式](PPT版式/) · 23 张，现代家居 6 张、GUCCI 品牌调研 5 张、夹纸式画册 5 张、B229作品集 7 张
+- [PPT版式](PPT版式/) · 30 张，现代家居 6 张、GUCCI 品牌调研 5 张、夹纸式画册 5 张、B229作品集 7 张、LOEWE家居香 7 张
 - [时尚专题排版](时尚专题排版/) · 6 张，Rick Owens 暗黑先锋三十年
 - [信笺与邀请函](信笺与邀请函/) · 4 张，ladyb.creative 4 张
-- [平面海报](平面海报/) · 27 张，拼贴排版 14 张、开心果甜品 9 张、瑞士风 4 张
+- [平面海报](平面海报/) · 37 张，拼贴排版 14 张、开心果甜品 9 张、瑞士风 4 张、排版的秩序 10 张
 - [设计风格参考](设计风格参考/) · 4 张，风格对照 4 张
 - [作品集排版](作品集排版/) · 20 张，黑胶唱片 20 张
+- [静物插画](静物插画/) · 12 张，颗粒渐变 12 张
 
 ## 图片索引
 
@@ -238,6 +239,35 @@
 | [<img src="平面海报/0025-黑白裁切.jpg" width="140" alt="黑白裁切">](平面海报/0025-黑白裁切.jpg) | 平面海报 · 25 黑白裁切 | 瑞士风、无衬线体、局部特写 | 上幅以横线分开标题与照片，下幅用色块遮挡照片。 | [感知VCR · 小红书](https://www.xiaohongshu.com/discovery/item/6a182c2f000000000702e881) |
 | [<img src="平面海报/0026-编号与圆框.jpg" width="140" alt="编号与圆框">](平面海报/0026-编号与圆框.jpg) | 平面海报 · 26 编号与圆框 | 瑞士风、编号列表、几何构成 | 将编号圈形放大为下一幅海报的外框。 | [感知VCR · 小红书](https://www.xiaohongshu.com/discovery/item/6a182c2f000000000702e881) |
 | [<img src="平面海报/0027-对角静物.jpg" width="140" alt="对角静物">](平面海报/0027-对角静物.jpg) | 平面海报 · 27 对角静物 | 瑞士风、大标题、对角构图 | 把黑白小图放在对角，中央留给三行短句。 | [感知VCR · 小红书](https://www.xiaohongshu.com/discovery/item/6a182c2f000000000702e881) |
+| [<img src="平面海报/0028-秩序九宫格.jpg" width="140" alt="秩序九宫格">](平面海报/0028-秩序九宫格.jpg) | 平面海报 · 28 秩序九宫格 | 排版的秩序、九宫格、系列总览 | 用等宽黑色间隔并置九种版式，方便比较图文比例。 | [高斯模糊Design · 小红书](https://www.xiaohongshu.com/discovery/item/6a05eea4000000000702ec2a) |
+| [<img src="平面海报/0029-掌心服务清单.jpg" width="140" alt="掌心服务清单">](平面海报/0029-掌心服务清单.jpg) | 平面海报 · 29 掌心服务清单 | 排版的秩序、中轴排版、橄榄绿 | 把重点文字放进色块，再用双手图形从下方托住。 | [高斯模糊Design · 小红书](https://www.xiaohongshu.com/discovery/item/6a05eea4000000000702ec2a) |
+| [<img src="平面海报/0030-窗边工作室.jpg" width="140" alt="窗边工作室">](平面海报/0030-窗边工作室.jpg) | 平面海报 · 30 窗边工作室 | 排版的秩序、非对称网格、蓝色小字 | 室内大图下沿接入一列窄图，让蓝色标题和正文分居两侧。 | [高斯模糊Design · 小红书](https://www.xiaohongshu.com/discovery/item/6a05eea4000000000702ec2a) |
+| [<img src="平面海报/0031-室内选材袋.jpg" width="140" alt="室内选材袋">](平面海报/0031-室内选材袋.jpg) | 平面海报 · 31 室内选材袋 | 排版的秩序、口袋拼贴、灰绿色 | 让家具和色卡露出口袋上缘，下半幅留给白色字标。 | [高斯模糊Design · 小红书](https://www.xiaohongshu.com/discovery/item/6a05eea4000000000702ec2a) |
+| [<img src="平面海报/0032-餐桌边注.jpg" width="140" alt="餐桌边注">](平面海报/0032-餐桌边注.jpg) | 平面海报 · 32 餐桌边注 | 排版的秩序、竖排标题、大留白 | 把竖排标题贴在左边缘，窄栏说明紧靠主图右侧。 | [高斯模糊Design · 小红书](https://www.xiaohongshu.com/discovery/item/6a05eea4000000000702ec2a) |
+| [<img src="平面海报/0033-田垄活页.jpg" width="140" alt="田垄活页">](平面海报/0033-田垄活页.jpg) | 平面海报 · 33 田垄活页 | 排版的秩序、金属装订、自然摄影 | 用三个装订环横跨田野照片和文字页的接缝。 | [高斯模糊Design · 小红书](https://www.xiaohongshu.com/discovery/item/6a05eea4000000000702ec2a) |
+| [<img src="平面海报/0034-海岸夏日.jpg" width="140" alt="海岸夏日">](平面海报/0034-海岸夏日.jpg) | 平面海报 · 34 海岸夏日 | 排版的秩序、手写体、图文叠压 | 让白色手写字跨过岩壁进入蓝天，底部另排一行细体大字。 | [高斯模糊Design · 小红书](https://www.xiaohongshu.com/discovery/item/6a05eea4000000000702ec2a) |
+| [<img src="平面海报/0035-山景与门洞.jpg" width="140" alt="山景与门洞">](平面海报/0035-山景与门洞.jpg) | 平面海报 · 35 山景与门洞 | 排版的秩序、双图并置、手绘标注 | 两幅照片等高排列，用箭头把零散注释引向细节。 | [高斯模糊Design · 小红书](https://www.xiaohongshu.com/discovery/item/6a05eea4000000000702ec2a) |
+| [<img src="平面海报/0036-蓝色小景.jpg" width="140" alt="蓝色小景">](平面海报/0036-蓝色小景.jpg) | 平面海报 · 36 蓝色小景 | 排版的秩序、中轴排版、花体字 | 用一大两小三张照片压叠成组，正文宽度与图组呼应。 | [高斯模糊Design · 小红书](https://www.xiaohongshu.com/discovery/item/6a05eea4000000000702ec2a) |
+| [<img src="平面海报/0037-餐厅空间.jpg" width="140" alt="餐厅空间">](平面海报/0037-餐厅空间.jpg) | 平面海报 · 37 餐厅空间 | 排版的秩序、横幅摄影、衬线体 | 将店名和地点居中排在横图下，详细介绍另起一段靠近页脚。 | [高斯模糊Design · 小红书](https://www.xiaohongshu.com/discovery/item/6a05eea4000000000702ec2a) |
+| [<img src="PPT版式/0024-罗意威封面.jpg" width="140" alt="罗意威封面">](PPT版式/0024-罗意威封面.jpg) | PPT版式 · 24 罗意威封面 | LOEWE家居香、竖排字标、深色静物 | 让竖排品牌名贴着照片边缘，左侧浅底保留小字。 | [蓝翔校花PPT · 小红书](https://www.xiaohongshu.com/discovery/item/69faaa3d0000000038035ce6) |
+| [<img src="PPT版式/0025-番茄与品牌语调.jpg" width="140" alt="番茄与品牌语调">](PPT版式/0025-番茄与品牌语调.jpg) | PPT版式 · 25 番茄与品牌语调 | LOEWE家居香、暖棕色、产品抠图 | 用番茄枝叶围出文字空间，下页沿用同色细线划分条目。 | [蓝翔校花PPT · 小红书](https://www.xiaohongshu.com/discovery/item/69faaa3d0000000038035ce6) |
+| [<img src="PPT版式/0026-新品陈列.jpg" width="140" alt="新品陈列">](PPT版式/0026-新品陈列.jpg) | PPT版式 · 26 新品陈列 | LOEWE家居香、三栏排版、错位网格 | 两侧产品图顶端对齐，中间一张下移为标题留位。 | [蓝翔校花PPT · 小红书](https://www.xiaohongshu.com/discovery/item/69faaa3d0000000038035ce6) |
+| [<img src="PPT版式/0027-柑橘与香氛蜡烛.jpg" width="140" alt="柑橘与香氛蜡烛">](PPT版式/0027-柑橘与香氛蜡烛.jpg) | PPT版式 · 27 柑橘与香氛蜡烛 | LOEWE家居香、悬浮构图、横向色块 | 上页让果实围绕产品，下页用深色横带衬出浅色烛身。 | [蓝翔校花PPT · 小红书](https://www.xiaohongshu.com/discovery/item/69faaa3d0000000038035ce6) |
+| [<img src="PPT版式/0028-新品与细节.jpg" width="140" alt="新品与细节">](PPT版式/0028-新品与细节.jpg) | PPT版式 · 28 新品与细节 | LOEWE家居香、图文分栏、微距摄影 | 用两侧图卡夹住新品标题，下一页放大番茄局部。 | [蓝翔校花PPT · 小红书](https://www.xiaohongshu.com/discovery/item/69faaa3d0000000038035ce6) |
+| [<img src="PPT版式/0029-系列色彩.jpg" width="140" alt="系列色彩">](PPT版式/0029-系列色彩.jpg) | PPT版式 · 29 系列色彩 | LOEWE家居香、三联画、植物摄影 | 在字标下并排三幅等宽小图，下页改用半幅叶片特写。 | [蓝翔校花PPT · 小红书](https://www.xiaohongshu.com/discovery/item/69faaa3d0000000038035ce6) |
+| [<img src="PPT版式/0030-产品索引与尾页.jpg" width="140" alt="产品索引与尾页">](PPT版式/0030-产品索引与尾页.jpg) | PPT版式 · 30 产品索引与尾页 | LOEWE家居香、图片条带、极简留白 | 先用横排缩略图回顾系列，再用一张居中小图收尾。 | [蓝翔校花PPT · 小红书](https://www.xiaohongshu.com/discovery/item/69faaa3d0000000038035ce6) |
+| [<img src="静物插画/0001-红果与白布.jpg" width="140" alt="红果与白布">](静物插画/0001-红果与白布.jpg) | 静物插画 · 01 红果与白布 | 颗粒渐变、柔光、织物褶皱 | 用白布的起伏衬托红果下缘的反光。 | [悦嬷嬷 · 小红书](https://www.xiaohongshu.com/discovery/item/6b1e401d00000000150241ad) |
+| [<img src="静物插画/0002-焦面蛋糕.jpg" width="140" alt="焦面蛋糕">](静物插画/0002-焦面蛋糕.jpg) | 静物插画 · 02 焦面蛋糕 | 颗粒渐变、切面、明暗对比 | 用弧形深棕表皮包住浅黄切面，突出厚度。 | [悦嬷嬷 · 小红书](https://www.xiaohongshu.com/discovery/item/6b1e401d00000000150241ad) |
+| [<img src="静物插画/0003-半透果篮.jpg" width="140" alt="半透果篮">](静物插画/0003-半透果篮.jpg) | 静物插画 · 03 半透果篮 | 颗粒渐变、半透明材质、暖色 | 让果实在篮沿上下呈现不同清晰度。 | [悦嬷嬷 · 小红书](https://www.xiaohongshu.com/discovery/item/6b1e401d00000000150241ad) |
+| [<img src="静物插画/0004-巧克力圆环.jpg" width="140" alt="巧克力圆环">](静物插画/0004-巧克力圆环.jpg) | 静物插画 · 04 巧克力圆环 | 颗粒渐变、重复构成、负空间 | 用环形排列的高光串起圆球，中央留出花形空隙。 | [悦嬷嬷 · 小红书](https://www.xiaohongshu.com/discovery/item/6b1e401d00000000150241ad) |
+| [<img src="静物插画/0005-金梨.jpg" width="140" alt="金梨">](静物插画/0005-金梨.jpg) | 静物插画 · 05 金梨 | 颗粒渐变、逆光、倒影 | 在深灰背景上提亮梨的底部，让台面映出轮廓。 | [悦嬷嬷 · 小红书](https://www.xiaohongshu.com/discovery/item/6b1e401d00000000150241ad) |
+| [<img src="静物插画/0006-红色饮品.jpg" width="140" alt="红色饮品">](静物插画/0006-红色饮品.jpg) | 静物插画 · 06 红色饮品 | 颗粒渐变、长投影、玻璃质感 | 让红色透过杯底延伸进斜向投影。 | [悦嬷嬷 · 小红书](https://www.xiaohongshu.com/discovery/item/6b1e401d00000000150241ad) |
+| [<img src="静物插画/0007-草莓大福.jpg" width="140" alt="草莓大福">](静物插画/0007-草莓大福.jpg) | 静物插画 · 07 草莓大福 | 颗粒渐变、剖面、黑色背景 | 用白色外皮包住红色果心，靠暗边表现凹陷。 | [悦嬷嬷 · 小红书](https://www.xiaohongshu.com/discovery/item/6b1e401d00000000150241ad) |
+| [<img src="静物插画/0008-冰块与琥珀饮品.jpg" width="140" alt="冰块与琥珀饮品">](静物插画/0008-冰块与琥珀饮品.jpg) | 静物插画 · 08 冰块与琥珀饮品 | 颗粒渐变、磨砂玻璃、冷暖对比 | 用清晰杯口和模糊杯底区分透明与磨砂区域。 | [悦嬷嬷 · 小红书](https://www.xiaohongshu.com/discovery/item/6b1e401d00000000150241ad) |
+| [<img src="静物插画/0009-樱桃果冻.jpg" width="140" alt="樱桃果冻">](静物插画/0009-樱桃果冻.jpg) | 静物插画 · 09 樱桃果冻 | 颗粒渐变、高光、黑色背景 | 用竖向亮带表现果冻棱面，细长樱桃梗打破对称。 | [悦嬷嬷 · 小红书](https://www.xiaohongshu.com/discovery/item/6b1e401d00000000150241ad) |
+| [<img src="静物插画/0010-草莓夹层.jpg" width="140" alt="草莓夹层">](静物插画/0010-草莓夹层.jpg) | 静物插画 · 10 草莓夹层 | 颗粒渐变、三角构图、几何切面 | 让红色果片在两层黄色糕体间重复出现。 | [悦嬷嬷 · 小红书](https://www.xiaohongshu.com/discovery/item/6b1e401d00000000150241ad) |
+| [<img src="静物插画/0011-紫葡萄球.jpg" width="140" alt="紫葡萄球">](静物插画/0011-紫葡萄球.jpg) | 静物插画 · 11 紫葡萄球 | 颗粒渐变、同色系、柔焦 | 将葡萄边缘虚化，保留外层球体的清晰轮廓。 | [悦嬷嬷 · 小红书](https://www.xiaohongshu.com/discovery/item/6b1e401d00000000150241ad) |
+| [<img src="静物插画/0012-樱桃高脚杯.jpg" width="140" alt="樱桃高脚杯">](静物插画/0012-樱桃高脚杯.jpg) | 静物插画 · 12 樱桃高脚杯 | 颗粒渐变、对称构图、透明材质 | 用深色斜边勾勒杯身，让弯曲果梗伸出杯口。 | [悦嬷嬷 · 小红书](https://www.xiaohongshu.com/discovery/item/6b1e401d00000000150241ad) |
 
 ## 怎么找参考
 
